@@ -3,7 +3,7 @@
     {
       "table": "1",
       "lastMsgId": 536,
-      "orderNo": 6,
+      "orderNo": 5,
       "items": [
         {
           "id": "item-1795388973237",
@@ -11,7 +11,7 @@
           "price": 329,
           "size": "50 мл",
           "note": "",
-          "qty": 1,
+          "qty": 13,
           "batchId": "bmx0q3cgw-z2k4"
         },
         {
@@ -22,24 +22,6 @@
           "note": "",
           "qty": 1,
           "batchId": "bmx0sjn2p-c4zo"
-        },
-        {
-          "id": "item-1795388973237",
-          "name": "Jagermeister",
-          "price": 329,
-          "size": "50 мл",
-          "note": "",
-          "qty": 1,
-          "batchId": "bmx0sjtu9-k7z5"
-        },
-        {
-          "id": "item-1795388973237",
-          "name": "Jagermeister",
-          "price": 329,
-          "size": "50 мл",
-          "note": "",
-          "qty": 11,
-          "batchId": "bmx14xlf7-fo3n"
         },
         {
           "id": "whiskey",
@@ -58,15 +40,6 @@
           "note": "",
           "qty": 1,
           "batchId": "bmx14xryr-2kg3"
-        },
-        {
-          "id": "chips-lays",
-          "name": "Чипсы на выбор (LAYS)",
-          "price": 350,
-          "size": "",
-          "note": "Сметана лук",
-          "qty": 1,
-          "batchId": "bmx153r8n-olf9"
         }
       ]
     }
@@ -379,5 +352,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1795914468937
+  "updatedAt": 1795914455125
 }
