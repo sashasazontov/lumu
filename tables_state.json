@@ -38,7 +38,7 @@
           "price": 329,
           "size": "50 мл",
           "note": "",
-          "qty": 5,
+          "qty": 6,
           "batchId": "bmx14xlf7-fo3n"
         },
         {
@@ -370,5 +370,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1795914189583
+  "updatedAt": 1795914263995
 }
