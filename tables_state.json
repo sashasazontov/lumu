@@ -3,7 +3,7 @@
     {
       "table": "1",
       "lastMsgId": 536,
-      "orderNo": 2,
+      "orderNo": 4,
       "items": [
         {
           "id": "item-1795388973237",
@@ -22,6 +22,33 @@
           "note": "",
           "qty": 1,
           "batchId": "bmx0sjn2p-c4zo"
+        },
+        {
+          "id": "item-1795388973237",
+          "name": "Jagermeister",
+          "price": 329,
+          "size": "50 мл",
+          "note": "",
+          "qty": 1,
+          "batchId": "bmx0sjtu9-k7z5"
+        },
+        {
+          "id": "item-1795388973237",
+          "name": "Jagermeister",
+          "price": 329,
+          "size": "50 мл",
+          "note": "",
+          "qty": 5,
+          "batchId": "bmx14xlf7-fo3n"
+        },
+        {
+          "id": "whiskey",
+          "name": "Виски",
+          "price": 279,
+          "size": "50 мл",
+          "note": "",
+          "qty": 1,
+          "batchId": "bmx14xlf7-fo3n"
         }
       ]
     }
@@ -334,5 +361,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1795893374650
+  "updatedAt": 1795914181299
 }
