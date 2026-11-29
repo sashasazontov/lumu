@@ -64,6 +64,22 @@
       "guests": 4,
       "closedAt": "2026-11-29T01:17:06.238Z",
       "pay": "💵 Наличка"
+    },
+    {
+      "table": "3",
+      "lastMsgId": 557,
+      "orderNo": 1,
+      "items": [
+        {
+          "id": "kalyan-standard",
+          "name": "Кальян Стандарт",
+          "price": 1500,
+          "size": "",
+          "note": "Musthave-Ягодный морс 100%",
+          "qty": 1,
+          "batchId": "bmx21ehnk-7p3k"
+        }
+      ]
     }
   ],
   "closedTables": [
@@ -374,5 +390,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1795915164020
+  "updatedAt": 1795968717294
 }
