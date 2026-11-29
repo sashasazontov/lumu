@@ -1,5 +1,1093 @@
 [
   {
+    "inventoryAt": "2026-11-29T16:01:42.980Z",
+    "week": "2026-11-22",
+    "by": "админ",
+    "items": [
+      {
+        "id": "wine-red",
+        "name": "Вино красное",
+        "price": 2499,
+        "expected": 1,
+        "actual": 1,
+        "diff": 0
+      },
+      {
+        "id": "red-bull-b",
+        "name": "Red Bull Б",
+        "price": 479,
+        "expected": 15,
+        "actual": 14,
+        "diff": -1
+      },
+      {
+        "id": "cheese-kosichka",
+        "name": "Сыр",
+        "price": 449,
+        "expected": 2,
+        "actual": 2,
+        "diff": 0
+      },
+      {
+        "id": "olives",
+        "name": "Оливки",
+        "price": 390,
+        "expected": 1,
+        "actual": 1,
+        "diff": 0
+      },
+      {
+        "id": "prunes-olives",
+        "name": "Маслины",
+        "price": 390,
+        "expected": 3,
+        "actual": 3,
+        "diff": 0
+      },
+      {
+        "id": "adrenaline-b",
+        "name": "Adrenaline Б",
+        "price": 379,
+        "expected": 24,
+        "actual": 20,
+        "diff": -4
+      },
+      {
+        "id": "red-bull-m",
+        "name": "Red Bull М",
+        "price": 379,
+        "expected": 5,
+        "actual": 5,
+        "diff": 0
+      },
+      {
+        "id": "chips-lays",
+        "name": "Чипсы на выбор (LAYS)",
+        "price": 350,
+        "expected": 13,
+        "actual": 13,
+        "diff": 0
+      },
+      {
+        "id": "item-1795388973237",
+        "name": "Jagermeister",
+        "price": 329,
+        "expected": 8,
+        "actual": 2,
+        "diff": -6
+      },
+      {
+        "id": "beer-320",
+        "name": "Пиво за 320",
+        "price": 320,
+        "expected": 27,
+        "actual": 25,
+        "diff": -2
+      },
+      {
+        "id": "suhari",
+        "name": "Сухари",
+        "price": 300,
+        "expected": 18,
+        "actual": 16,
+        "diff": -2
+      },
+      {
+        "id": "beer-280",
+        "name": "Пиво за 280",
+        "price": 280,
+        "expected": 139,
+        "actual": 136,
+        "diff": -3
+      },
+      {
+        "id": "adrenaline-m",
+        "name": "Adrenaline М",
+        "price": 279,
+        "expected": 14,
+        "actual": 14,
+        "diff": 0
+      },
+      {
+        "id": "whiskey",
+        "name": "Виски",
+        "price": 279,
+        "expected": 19,
+        "actual": 19,
+        "diff": 0
+      },
+      {
+        "id": "vodka",
+        "name": "Водка",
+        "price": 279,
+        "expected": 20,
+        "actual": 10,
+        "diff": -10
+      },
+      {
+        "id": "sambuca",
+        "name": "Самбука",
+        "price": 279,
+        "expected": 7,
+        "actual": 6,
+        "diff": -1
+      },
+      {
+        "id": "cognac",
+        "name": "Коньяк",
+        "price": 279,
+        "expected": 20,
+        "actual": 2,
+        "diff": -18
+      },
+      {
+        "id": "pepsi",
+        "name": "Pepsi",
+        "price": 250,
+        "expected": 18,
+        "actual": 19,
+        "diff": 1
+      },
+      {
+        "id": "coca-cola",
+        "name": "Coca‑Cola",
+        "price": 250,
+        "expected": 19,
+        "actual": 19,
+        "diff": 0
+      },
+      {
+        "id": "fanta",
+        "name": "Fanta",
+        "price": 250,
+        "expected": 12,
+        "actual": 12,
+        "diff": 0
+      },
+      {
+        "id": "lipton",
+        "name": "Lipton Персик",
+        "price": 250,
+        "expected": 28,
+        "actual": 26,
+        "diff": -2
+      },
+      {
+        "id": "item-1795483090523",
+        "name": "Lipton Малина",
+        "price": 250,
+        "expected": 24,
+        "actual": 24,
+        "diff": 0
+      },
+      {
+        "id": "mohito-can",
+        "name": "Мохито в банке",
+        "price": 250,
+        "expected": 9,
+        "actual": 9,
+        "diff": 0
+      },
+      {
+        "id": "item-1795310786453",
+        "name": "Вода c газом Bonvida ",
+        "price": 199,
+        "expected": 5,
+        "actual": 5,
+        "diff": 0
+      },
+      {
+        "id": "item-1795311818077",
+        "name": "Вода без газа Bonvida ",
+        "price": 199,
+        "expected": 3,
+        "actual": 3,
+        "diff": 0
+      },
+      {
+        "id": "extra-j7kw8x",
+        "name": "Musthave — Арбуз",
+        "price": null,
+        "expected": 175,
+        "actual": 150,
+        "diff": -25
+      },
+      {
+        "id": "extra-6skj3d",
+        "name": "Musthave — Мандарин Апельсин",
+        "price": null,
+        "expected": 2,
+        "actual": 25,
+        "diff": 23
+      },
+      {
+        "id": "extra-1rimgvn",
+        "name": "Musthave — Лесные Ягоды",
+        "price": null,
+        "expected": 2,
+        "actual": 50,
+        "diff": 48
+      },
+      {
+        "id": "extra-1e3a2sx",
+        "name": "Musthave — Дыня",
+        "price": null,
+        "expected": 2,
+        "actual": 30,
+        "diff": 28
+      },
+      {
+        "id": "extra-1e3gc3n",
+        "name": "Musthave — Мята",
+        "price": null,
+        "expected": 2,
+        "actual": 45,
+        "diff": 43
+      },
+      {
+        "id": "extra-1tp4fc2",
+        "name": "Musthave — Садовая Клубника",
+        "price": null,
+        "expected": 1,
+        "actual": 25,
+        "diff": 24
+      },
+      {
+        "id": "extra-hnpzem",
+        "name": "Musthave — Арбуз, Виноград и Чернослив",
+        "price": null,
+        "expected": 1,
+        "actual": 25,
+        "diff": 24
+      },
+      {
+        "id": "extra-1nacotm",
+        "name": "Musthave — Яблочные Леденцы",
+        "price": null,
+        "expected": 1,
+        "actual": 25,
+        "diff": 24
+      },
+      {
+        "id": "extra-zjz7cm",
+        "name": "Musthave — Ягодный морс",
+        "price": null,
+        "expected": 1,
+        "actual": 25,
+        "diff": 24
+      },
+      {
+        "id": "extra-hhmh42",
+        "name": "Musthave — Ананасовые Колечки",
+        "price": null,
+        "expected": 1,
+        "actual": 5,
+        "diff": 4
+      },
+      {
+        "id": "extra-pekfh5",
+        "name": "Musthave — Вишневый Сок",
+        "price": null,
+        "expected": 1,
+        "actual": 25,
+        "diff": 24
+      },
+      {
+        "id": "extra-ai4p67",
+        "name": "Musthave — Грейпфрут",
+        "price": null,
+        "expected": 1,
+        "actual": 25,
+        "diff": 24
+      },
+      {
+        "id": "extra-pwepo3",
+        "name": "Musthave — Кислые ягоды",
+        "price": null,
+        "expected": 1,
+        "actual": 25,
+        "diff": 24
+      },
+      {
+        "id": "extra-1wj1a1p",
+        "name": "Musthave — Пинкман",
+        "price": null,
+        "expected": 15,
+        "actual": 0,
+        "diff": -15
+      },
+      {
+        "id": "extra-1azscvc",
+        "name": "Musthave — Мандарин",
+        "price": null,
+        "expected": 0,
+        "actual": 0,
+        "diff": 0
+      },
+      {
+        "id": "extra-19m5x6z",
+        "name": "Musthave — Клубника, Лимон, Арбуз",
+        "price": null,
+        "expected": 0,
+        "actual": 0,
+        "diff": 0
+      },
+      {
+        "id": "extra-1drfb4n",
+        "name": "Musthave — Киви, Яблоко и Лайм",
+        "price": null,
+        "expected": 0,
+        "actual": 0,
+        "diff": 0
+      },
+      {
+        "id": "extra-ywlx2",
+        "name": "Musthave — Голубика, Лимон и Лайм",
+        "price": null,
+        "expected": 0,
+        "actual": 0,
+        "diff": 0
+      },
+      {
+        "id": "extra-39jrxj",
+        "name": "Musthave — Напиток Кола",
+        "price": null,
+        "expected": 0,
+        "actual": 10,
+        "diff": 10
+      },
+      {
+        "id": "extra-70bppo",
+        "name": "Musthave — Барбарисовые Конфеты",
+        "price": null,
+        "expected": 0,
+        "actual": 0,
+        "diff": 0
+      },
+      {
+        "id": "extra-24nj6a",
+        "name": "Musthave — Малина",
+        "price": null,
+        "expected": 0,
+        "actual": 5,
+        "diff": 5
+      },
+      {
+        "id": "extra-hfa0a6",
+        "name": "Blackburn — Белый Виноград",
+        "price": null,
+        "expected": 1,
+        "actual": 25,
+        "diff": 24
+      },
+      {
+        "id": "extra-32sw1m",
+        "name": "Blackburn — Лимонад Байкал",
+        "price": null,
+        "expected": 1,
+        "actual": 25,
+        "diff": 24
+      },
+      {
+        "id": "extra-k8a6qj",
+        "name": "Blackburn — Лимонные Леденцы",
+        "price": null,
+        "expected": 1,
+        "actual": 25,
+        "diff": 24
+      },
+      {
+        "id": "extra-1qwkcge",
+        "name": "Blackburn — Дынная жвачка",
+        "price": null,
+        "expected": 1,
+        "actual": 5,
+        "diff": 4
+      },
+      {
+        "id": "extra-ziea3h",
+        "name": "Blackburn — Арктический Лед",
+        "price": null,
+        "expected": 10,
+        "actual": 0,
+        "diff": -10
+      },
+      {
+        "id": "extra-ghp6qt",
+        "name": "Blackburn — Классическая Кола",
+        "price": null,
+        "expected": 0,
+        "actual": 0,
+        "diff": 0
+      },
+      {
+        "id": "extra-1itk4gb",
+        "name": "Blackburn — Тростниковая Мята",
+        "price": null,
+        "expected": 0,
+        "actual": 0,
+        "diff": 0
+      },
+      {
+        "id": "extra-1n89ris",
+        "name": "Sebero — Энергетик",
+        "price": null,
+        "expected": 125,
+        "actual": 100,
+        "diff": -25
+      },
+      {
+        "id": "extra-19rs3fe",
+        "name": "Sebero — Маракуйя",
+        "price": null,
+        "expected": 80,
+        "actual": 75,
+        "diff": -5
+      },
+      {
+        "id": "extra-zyc6sd",
+        "name": "Sebero — Шипучка яблоко",
+        "price": null,
+        "expected": 20,
+        "actual": 10,
+        "diff": -10
+      },
+      {
+        "id": "extra-qp0htd",
+        "name": "Sebero — Цитрусовый шок",
+        "price": null,
+        "expected": 0,
+        "actual": 0,
+        "diff": 0
+      },
+      {
+        "id": "extra-1jqba2v",
+        "name": "Darkside — Персик",
+        "price": null,
+        "expected": 100,
+        "actual": 50,
+        "diff": -50
+      },
+      {
+        "id": "extra-1136q7d",
+        "name": "Darkside — Грейпфрут",
+        "price": null,
+        "expected": 50,
+        "actual": 0,
+        "diff": -50
+      },
+      {
+        "id": "extra-17rm77s",
+        "name": "Darkside — Ананас, Ментол, Киви",
+        "price": null,
+        "expected": 25,
+        "actual": 25,
+        "diff": 0
+      },
+      {
+        "id": "extra-183stgj",
+        "name": "Старый Мельник",
+        "price": null,
+        "expected": 29,
+        "actual": 28,
+        "diff": -1
+      },
+      {
+        "id": "extra-1sgm5bc",
+        "name": "Корона",
+        "price": null,
+        "expected": 26,
+        "actual": 19,
+        "diff": -7
+      },
+      {
+        "id": "extra-1u6oalp",
+        "name": "Реддс (Redd's)",
+        "price": null,
+        "expected": 21,
+        "actual": 21,
+        "diff": 0
+      },
+      {
+        "id": "extra-1ylbgiq",
+        "name": "Грин (Tuborg Green)",
+        "price": null,
+        "expected": 19,
+        "actual": 15,
+        "diff": -4
+      },
+      {
+        "id": "extra-1hx2t2w",
+        "name": "Стелла Артуа б/а",
+        "price": null,
+        "expected": 15,
+        "actual": 15,
+        "diff": 0
+      },
+      {
+        "id": "extra-3keq5n",
+        "name": "Стелла Артуа алко",
+        "price": null,
+        "expected": 14,
+        "actual": 14,
+        "diff": 0
+      },
+      {
+        "id": "extra-kfcag5",
+        "name": "Крушовице светлое",
+        "price": null,
+        "expected": 9,
+        "actual": 9,
+        "diff": 0
+      },
+      {
+        "id": "extra-mqu92w",
+        "name": "Гараж Лимон",
+        "price": null,
+        "expected": 7,
+        "actual": 6,
+        "diff": -1
+      },
+      {
+        "id": "extra-1kxsj6u",
+        "name": "Бад (Bud)",
+        "price": null,
+        "expected": 7,
+        "actual": 3,
+        "diff": -4
+      },
+      {
+        "id": "extra-nh8uh6",
+        "name": "Крона",
+        "price": null,
+        "expected": 7,
+        "actual": 7,
+        "diff": 0
+      },
+      {
+        "id": "extra-nauqxx",
+        "name": "Бочка",
+        "price": null,
+        "expected": 6,
+        "actual": 7,
+        "diff": 1
+      },
+      {
+        "id": "extra-p16ua7",
+        "name": "Томское",
+        "price": null,
+        "expected": 5,
+        "actual": 5,
+        "diff": 0
+      },
+      {
+        "id": "extra-1knxmvu",
+        "name": "Козел (Kozel)",
+        "price": null,
+        "expected": 2,
+        "actual": 2,
+        "diff": 0
+      },
+      {
+        "id": "extra-x9kqft",
+        "name": "Гараж Ананас",
+        "price": null,
+        "expected": 2,
+        "actual": 2,
+        "diff": 0
+      },
+      {
+        "id": "extra-mkhrl8",
+        "name": "Гараж Вишня",
+        "price": null,
+        "expected": 2,
+        "actual": 2,
+        "diff": 0
+      },
+      {
+        "id": "extra-muqla1",
+        "name": "Феникс Гранат-Малина",
+        "price": null,
+        "expected": 2,
+        "actual": 0,
+        "diff": -2
+      },
+      {
+        "id": "extra-vm0ks4",
+        "name": "Хугарден Вишня",
+        "price": null,
+        "expected": 2,
+        "actual": 2,
+        "diff": 0
+      },
+      {
+        "id": "extra-1ggz7zz",
+        "name": "Хугарден Грейпфрут",
+        "price": null,
+        "expected": 2,
+        "actual": 2,
+        "diff": 0
+      },
+      {
+        "id": "extra-12stmqh",
+        "name": "Феникс Виноград-Мандарин",
+        "price": null,
+        "expected": 1,
+        "actual": 0,
+        "diff": -1
+      },
+      {
+        "id": "extra-ij968w",
+        "name": "Липтон Малина",
+        "price": null,
+        "expected": 24,
+        "actual": 24,
+        "diff": 0
+      },
+      {
+        "id": "extra-dg6g4h",
+        "name": "Адреналин (большой)",
+        "price": null,
+        "expected": 21,
+        "actual": 20,
+        "diff": -1
+      },
+      {
+        "id": "extra-1se1ax0",
+        "name": "Кола (стекло)",
+        "price": null,
+        "expected": 21,
+        "actual": 19,
+        "diff": -2
+      },
+      {
+        "id": "extra-nkjhpt",
+        "name": "Пепси",
+        "price": null,
+        "expected": 19,
+        "actual": 19,
+        "diff": 0
+      },
+      {
+        "id": "extra-b8s2m6",
+        "name": "Ред Булл (большой)",
+        "price": null,
+        "expected": 15,
+        "actual": 14,
+        "diff": -1
+      },
+      {
+        "id": "extra-1y98vuk",
+        "name": "Адреналин (маленький)",
+        "price": null,
+        "expected": 14,
+        "actual": 5,
+        "diff": -9
+      },
+      {
+        "id": "extra-nnyoq0",
+        "name": "Фанта",
+        "price": null,
+        "expected": 13,
+        "actual": 12,
+        "diff": -1
+      },
+      {
+        "id": "extra-abrme6",
+        "name": "Мохито Голубика",
+        "price": null,
+        "expected": 6,
+        "actual": 6,
+        "diff": 0
+      },
+      {
+        "id": "extra-cg42ah",
+        "name": "Ред Булл (маленький)",
+        "price": null,
+        "expected": null,
+        "actual": 5,
+        "diff": 5
+      },
+      {
+        "id": "extra-1d7ib7o",
+        "name": "Вода газ. Bonvida",
+        "price": null,
+        "expected": 5,
+        "actual": 5,
+        "diff": 0
+      },
+      {
+        "id": "extra-1s5vrwv",
+        "name": "Вода б/г Bonvida",
+        "price": null,
+        "expected": 5,
+        "actual": 3,
+        "diff": -2
+      },
+      {
+        "id": "extra-1iss4g4",
+        "name": "Мохито Клубника",
+        "price": null,
+        "expected": 3,
+        "actual": 3,
+        "diff": 0
+      },
+      {
+        "id": "extra-11i3ex",
+        "name": "Сок Ананас",
+        "price": null,
+        "expected": 3,
+        "actual": 1,
+        "diff": -2
+      },
+      {
+        "id": "extra-56i4an",
+        "name": "Сок Яблочный",
+        "price": null,
+        "expected": 2,
+        "actual": 1,
+        "diff": -1
+      },
+      {
+        "id": "extra-1oco5zn",
+        "name": "Сок Апельсиновый",
+        "price": null,
+        "expected": 1,
+        "actual": 0,
+        "diff": -1
+      },
+      {
+        "id": "extra-11t668o",
+        "name": "Сок Вишневый",
+        "price": null,
+        "expected": 1000,
+        "actual": 1,
+        "diff": -999
+      },
+      {
+        "id": "extra-1y8cgez",
+        "name": "Сок Виноградный",
+        "price": null,
+        "expected": 1000,
+        "actual": 1,
+        "diff": -999
+      },
+      {
+        "id": "extra-nq95f3",
+        "name": "Чипсы",
+        "price": null,
+        "expected": 17,
+        "actual": 14,
+        "diff": -3
+      },
+      {
+        "id": "extra-kgdbgo",
+        "name": "Сухарики",
+        "price": null,
+        "expected": 16,
+        "actual": 14,
+        "diff": -2
+      },
+      {
+        "id": "extra-1nyou2k",
+        "name": "Гренки",
+        "price": null,
+        "expected": 4,
+        "actual": 3,
+        "diff": -1
+      },
+      {
+        "id": "extra-w1jxkm",
+        "name": "Попкорн",
+        "price": null,
+        "expected": 2,
+        "actual": 2,
+        "diff": 0
+      },
+      {
+        "id": "extra-1wpqhhw",
+        "name": "Салями",
+        "price": null,
+        "expected": 1,
+        "actual": 1,
+        "diff": 0
+      },
+      {
+        "id": "extra-v98v4j",
+        "name": "Сыр Косичка",
+        "price": null,
+        "expected": 300,
+        "actual": 1,
+        "diff": -299
+      },
+      {
+        "id": "extra-xitgoi",
+        "name": "Кола (хаус)",
+        "price": null,
+        "expected": 3000,
+        "actual": 1.5,
+        "diff": -2998.5
+      },
+      {
+        "id": "extra-46u6a0",
+        "name": "Водка Архангельская (хаус)",
+        "price": null,
+        "expected": 1200,
+        "actual": 1.4,
+        "diff": -1198.6
+      },
+      {
+        "id": "extra-9zcd56",
+        "name": "Гренадин (сироп)",
+        "price": null,
+        "expected": 1250,
+        "actual": 1.25,
+        "diff": -1248.75
+      },
+      {
+        "id": "extra-ytk9tm",
+        "name": "Самбука (хаус)",
+        "price": null,
+        "expected": 1000,
+        "actual": 0.4,
+        "diff": -999.6
+      },
+      {
+        "id": "extra-uzpuar",
+        "name": "Тархун (сироп)",
+        "price": null,
+        "expected": 1000,
+        "actual": 1,
+        "diff": -999
+      },
+      {
+        "id": "extra-tym79c",
+        "name": "Мартини",
+        "price": null,
+        "expected": 1000,
+        "actual": 1,
+        "diff": -999
+      },
+      {
+        "id": "extra-1l4zfge",
+        "name": "Тоник (хаус)",
+        "price": null,
+        "expected": 800,
+        "actual": 0.5,
+        "diff": -799.5
+      },
+      {
+        "id": "extra-krua05",
+        "name": "Абсент (хаус)",
+        "price": null,
+        "expected": 700,
+        "actual": 0.45,
+        "diff": -699.55
+      },
+      {
+        "id": "extra-3i6v8e",
+        "name": "Ягермейстер",
+        "price": null,
+        "expected": 700,
+        "actual": 0.1,
+        "diff": -699.9
+      },
+      {
+        "id": "extra-qxk39b",
+        "name": "Лимончелло",
+        "price": null,
+        "expected": 700,
+        "actual": 0.7,
+        "diff": -699.3
+      },
+      {
+        "id": "extra-x9pnbd",
+        "name": "Сок яблочный (хаус)",
+        "price": null,
+        "expected": 500,
+        "actual": 0,
+        "diff": -500
+      },
+      {
+        "id": "extra-1db71am",
+        "name": "Вода с газом",
+        "price": null,
+        "expected": 500,
+        "actual": 3,
+        "diff": -497
+      },
+      {
+        "id": "extra-1g7askp",
+        "name": "Ром (хаус)",
+        "price": null,
+        "expected": 500,
+        "actual": 0.3,
+        "diff": -499.7
+      },
+      {
+        "id": "extra-10px4lf",
+        "name": "Текила (хаус)",
+        "price": null,
+        "expected": 500,
+        "actual": 0.3,
+        "diff": -499.7
+      },
+      {
+        "id": "extra-1lq2r2l",
+        "name": "Маракуйя (сироп)",
+        "price": null,
+        "expected": 500,
+        "actual": 0.2,
+        "diff": -499.8
+      },
+      {
+        "id": "extra-1ojjbf2",
+        "name": "Джин (хаус)",
+        "price": null,
+        "expected": 450,
+        "actual": 0.45,
+        "diff": -449.55
+      },
+      {
+        "id": "extra-ifvqer",
+        "name": "Сливочный ликер",
+        "price": null,
+        "expected": 400,
+        "actual": 0.4,
+        "diff": -399.6
+      },
+      {
+        "id": "extra-swgqx5",
+        "name": "Трипл сек",
+        "price": null,
+        "expected": 400,
+        "actual": 0.35,
+        "diff": -399.65
+      },
+      {
+        "id": "extra-ldanzm",
+        "name": "Кофейный ликер",
+        "price": null,
+        "expected": 400,
+        "actual": 0.3,
+        "diff": -399.7
+      },
+      {
+        "id": "extra-xy2ckq",
+        "name": "Морс (хаус)",
+        "price": null,
+        "expected": 200,
+        "actual": 0,
+        "diff": -200
+      },
+      {
+        "id": "extra-1vaordc",
+        "name": "Апельсиновый сироп",
+        "price": null,
+        "expected": 140,
+        "actual": 0,
+        "diff": -140
+      },
+      {
+        "id": "extra-1etdl5y",
+        "name": "Манго (сироп)",
+        "price": null,
+        "expected": 120,
+        "actual": 0,
+        "diff": -120
+      },
+      {
+        "id": "extra-1mboijk",
+        "name": "Кокосовый сироп",
+        "price": null,
+        "expected": 75,
+        "actual": 0,
+        "diff": -75
+      },
+      {
+        "id": "extra-z04zql",
+        "name": "Блю Кюрасао (сироп)",
+        "price": null,
+        "expected": 50,
+        "actual": 0,
+        "diff": -50
+      },
+      {
+        "id": "extra-1ewo5ep",
+        "name": "Клубничный сироп",
+        "price": null,
+        "expected": 50,
+        "actual": 0,
+        "diff": -50
+      },
+      {
+        "id": "extra-v47bg9",
+        "name": "Блю Кюрасао (ликер)",
+        "price": null,
+        "expected": 150,
+        "actual": 1.2,
+        "diff": -148.8
+      },
+      {
+        "id": "extra-1nyv2x9",
+        "name": "Виски Вильямс (William Lawson's)",
+        "price": null,
+        "expected": 1,
+        "actual": 900,
+        "diff": 899
+      },
+      {
+        "id": "extra-njknqa",
+        "name": "Персиковый ликер",
+        "price": null,
+        "expected": 1,
+        "actual": 0.85,
+        "diff": -0.15000000000000002
+      },
+      {
+        "id": "extra-qu0pr7",
+        "name": "Коньяк Ной",
+        "price": null,
+        "expected": 1,
+        "actual": 1,
+        "diff": 0
+      },
+      {
+        "id": "extra-1j9l2pr",
+        "name": "Коньяк Руставели",
+        "price": null,
+        "expected": 1,
+        "actual": 1,
+        "diff": 0
+      },
+      {
+        "id": "extra-16g4uh1",
+        "name": "Вино красное",
+        "price": null,
+        "expected": 1,
+        "actual": 1,
+        "diff": 0
+      },
+      {
+        "id": "extra-v2gg2y",
+        "name": "Энергетик (хаус)",
+        "price": null,
+        "expected": 1,
+        "actual": 0.7,
+        "diff": -0.30000000000000004
+      },
+      {
+        "id": "extra-1g8wl9u",
+        "name": "Водка Белуга (на продажу)",
+        "price": null,
+        "expected": 0,
+        "actual": 0,
+        "diff": 0
+      }
+    ],
+    "flavors": []
+  },
+  {
     "inventoryAt": "2026-11-25T02:23:22.271Z",
     "week": "2026-11-22",
     "by": "админ",
