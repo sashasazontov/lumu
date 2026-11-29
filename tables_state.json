@@ -1,6 +1,5 @@
 {
-  "tables": [],
-  "closedTables": [
+  "tables": [
     {
       "table": "1",
       "lastMsgId": 536,
@@ -65,7 +64,9 @@
       "guests": 4,
       "closedAt": "2026-11-29T01:17:06.238Z",
       "pay": "💵 Наличка"
-    },
+    }
+  ],
+  "closedTables": [
     {
       "table": "5",
       "lastMsgId": 534,
@@ -373,5 +374,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1795915027742
+  "updatedAt": 1795915164020
 }
