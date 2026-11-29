@@ -3,7 +3,7 @@
     {
       "table": "1",
       "lastMsgId": 536,
-      "orderNo": 4,
+      "orderNo": 5,
       "items": [
         {
           "id": "item-1795388973237",
@@ -49,6 +49,15 @@
           "note": "",
           "qty": 1,
           "batchId": "bmx14xlf7-fo3n"
+        },
+        {
+          "id": "coca-cola",
+          "name": "Coca‑Cola",
+          "price": 250,
+          "size": "",
+          "note": "",
+          "qty": 1,
+          "batchId": "bmx14xryr-2kg3"
         }
       ]
     }
@@ -361,5 +370,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1795914181299
+  "updatedAt": 1795914189583
 }
