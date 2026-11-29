@@ -3,7 +3,7 @@
     {
       "table": "1",
       "lastMsgId": 536,
-      "orderNo": 5,
+      "orderNo": 7,
       "items": [
         {
           "id": "item-1795388973237",
@@ -40,6 +40,24 @@
           "note": "",
           "qty": 1,
           "batchId": "bmx14xryr-2kg3"
+        },
+        {
+          "id": "sambuca",
+          "name": "Самбука",
+          "price": 279,
+          "size": "50 мл",
+          "note": "",
+          "qty": 1,
+          "batchId": "bmx153vg4-4faq"
+        },
+        {
+          "id": "pepsi",
+          "name": "Pepsi",
+          "price": 250,
+          "size": "",
+          "note": "",
+          "qty": 1,
+          "batchId": "bmx159trh-zbgk"
         }
       ]
     }
@@ -352,5 +370,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1795914455125
+  "updatedAt": 1795914755509
 }
