@@ -3,7 +3,7 @@
     {
       "table": "1",
       "lastMsgId": 536,
-      "orderNo": 7,
+      "orderNo": 8,
       "items": [
         {
           "id": "item-1795388973237",
@@ -42,15 +42,6 @@
           "batchId": "bmx14xryr-2kg3"
         },
         {
-          "id": "sambuca",
-          "name": "Самбука",
-          "price": 279,
-          "size": "50 мл",
-          "note": "",
-          "qty": 1,
-          "batchId": "bmx153vg4-4faq"
-        },
-        {
           "id": "pepsi",
           "name": "Pepsi",
           "price": 250,
@@ -58,6 +49,15 @@
           "note": "",
           "qty": 1,
           "batchId": "bmx159trh-zbgk"
+        },
+        {
+          "id": "chips-lays",
+          "name": "Чипсы на выбор (LAYS)",
+          "price": 350,
+          "size": "",
+          "note": "",
+          "qty": 1,
+          "batchId": "bmx15aj6n-990e"
         }
       ]
     }
@@ -370,5 +370,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1795914755509
+  "updatedAt": 1795914931516
 }
