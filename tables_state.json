@@ -3,7 +3,7 @@
     {
       "table": "1",
       "lastMsgId": 536,
-      "orderNo": 5,
+      "orderNo": 6,
       "items": [
         {
           "id": "item-1795388973237",
@@ -38,7 +38,7 @@
           "price": 329,
           "size": "50 мл",
           "note": "",
-          "qty": 10,
+          "qty": 11,
           "batchId": "bmx14xlf7-fo3n"
         },
         {
@@ -58,6 +58,15 @@
           "note": "",
           "qty": 1,
           "batchId": "bmx14xryr-2kg3"
+        },
+        {
+          "id": "chips-lays",
+          "name": "Чипсы на выбор (LAYS)",
+          "price": 350,
+          "size": "",
+          "note": "Сметана лук",
+          "qty": 1,
+          "batchId": "bmx153r8n-olf9"
         }
       ]
     }
@@ -370,5 +379,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1795914420314
+  "updatedAt": 1795914468937
 }
