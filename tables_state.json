@@ -1,5 +1,31 @@
 {
-  "tables": [],
+  "tables": [
+    {
+      "table": "3",
+      "lastMsgId": null,
+      "orderNo": 1,
+      "items": [
+        {
+          "id": "serving",
+          "name": "Сервировка и предоставление посуды для еды, принесённой с собой",
+          "price": 400,
+          "size": "",
+          "note": "",
+          "qty": 1,
+          "batchId": "bmx282kho-l735"
+        },
+        {
+          "id": "chips-lays",
+          "name": "Чипсы на выбор (LAYS)",
+          "price": 350,
+          "size": "",
+          "note": "С солью",
+          "qty": 1,
+          "batchId": "bmx282kho-l735"
+        }
+      ]
+    }
+  ],
   "closedTables": [
     {
       "table": "3",
@@ -392,5 +418,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1795972700106
+  "updatedAt": 1795979917850
 }
