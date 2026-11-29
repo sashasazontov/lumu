@@ -2,7 +2,7 @@
   "tables": [
     {
       "table": "3",
-      "lastMsgId": null,
+      "lastMsgId": 563,
       "orderNo": 1,
       "items": [
         {
@@ -418,5 +418,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1795979917850
+  "updatedAt": 1795979919663
 }
