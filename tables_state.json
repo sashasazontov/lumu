@@ -1,5 +1,6 @@
 {
-  "tables": [
+  "tables": [],
+  "closedTables": [
     {
       "table": "3",
       "lastMsgId": 557,
@@ -14,10 +15,11 @@
           "qty": 1,
           "batchId": "bmx21ehnk-7p3k"
         }
-      ]
-    }
-  ],
-  "closedTables": [
+      ],
+      "guests": 2,
+      "closedAt": "2026-11-29T17:18:18.603Z",
+      "pay": "💳 Перевод"
+    },
     {
       "table": "1",
       "lastMsgId": 536,
@@ -390,5 +392,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1795968882228
+  "updatedAt": 1795972700106
 }
