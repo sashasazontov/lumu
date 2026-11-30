@@ -1,5 +1,96 @@
 [
   {
+    "table": "1",
+    "lastMsgId": 583,
+    "orderNo": 2,
+    "items": [
+      {
+        "id": "kalyan-standard",
+        "name": "Кальян Стандарт",
+        "price": 1700,
+        "size": "",
+        "note": "Dark Side — Персик 50% + Musthave-Малина 50%",
+        "qty": 1,
+        "batchId": "bmx3k5i7m-pmzx"
+      },
+      {
+        "id": "item-1795311818077",
+        "name": "Вода без газа Bonvida ",
+        "price": 199,
+        "size": "",
+        "note": "",
+        "qty": 1,
+        "batchId": "bmx3k5i7m-pmzx"
+      },
+      {
+        "id": "shot-fly-girl",
+        "name": "Fly girl",
+        "price": 349,
+        "size": "60 мл",
+        "note": "",
+        "qty": 1,
+        "batchId": "bmx3rp356-bf99"
+      },
+      {
+        "id": "shot-boyarsky",
+        "name": "Боярский",
+        "price": 349,
+        "size": "60 мл",
+        "note": "",
+        "qty": 1,
+        "batchId": "bmx3rp356-bf99"
+      },
+      {
+        "id": "shot-rainbow",
+        "name": "Радуга",
+        "price": 349,
+        "size": "60 мл",
+        "note": "",
+        "qty": 1,
+        "batchId": "bmx3rp356-bf99"
+      },
+      {
+        "id": "shot-patriot",
+        "name": "Патриот",
+        "price": 349,
+        "size": "60 мл",
+        "note": "",
+        "qty": 1,
+        "batchId": "bmx3rp356-bf99"
+      },
+      {
+        "id": "shot-octopus",
+        "name": "Осьминог",
+        "price": 349,
+        "size": "60 мл",
+        "note": "",
+        "qty": 1,
+        "batchId": "bmx3rp356-bf99"
+      },
+      {
+        "id": "shot-limonchella",
+        "name": "Лимончелла",
+        "price": 349,
+        "size": "60 мл",
+        "note": "",
+        "qty": 1,
+        "batchId": "bmx3rp356-bf99"
+      },
+      {
+        "id": "lipton",
+        "name": "Lipton Персик",
+        "price": 250,
+        "size": "",
+        "note": "",
+        "qty": 1,
+        "batchId": "bmx3rp356-bf99"
+      }
+    ],
+    "discount": 100,
+    "closedAt": "2026-11-30T21:16:10.026Z",
+    "pay": "💵 Наличка"
+  },
+  {
     "table": "5",
     "lastMsgId": 581,
     "orderNo": 2,
