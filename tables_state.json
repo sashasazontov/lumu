@@ -1,6 +1,78 @@
 {
   "tables": [
     {
+      "table": "4",
+      "lastMsgId": 585,
+      "orderNo": 3,
+      "items": [
+        {
+          "id": "beer-280",
+          "name": "Пиво за 280",
+          "price": 280,
+          "size": "",
+          "note": "Стелла алко",
+          "qty": 1,
+          "batchId": "bmx3qq689-50wn"
+        },
+        {
+          "id": "item-1795310786453",
+          "name": "Вода c газом Bonvida ",
+          "price": 199,
+          "size": "",
+          "note": "",
+          "qty": 2,
+          "batchId": "bmx3qq689-50wn"
+        },
+        {
+          "id": "kalyan-two-flavors",
+          "name": "Кальян от двух вкусов",
+          "price": 2000,
+          "size": "",
+          "note": "Musthave-Мандарин Апельсин 50% + Musthave-Грейпфрут 50%",
+          "qty": 1,
+          "batchId": "bmx3qq689-50wn"
+        },
+        {
+          "id": "kalyan-standard",
+          "name": "Кальян Стандарт",
+          "price": 1500,
+          "size": "",
+          "note": "Musthave-Лесные Ягоды 100%",
+          "qty": 1,
+          "batchId": "bmx3qq689-50wn"
+        },
+        {
+          "id": "item-1795310786453",
+          "name": "Вода c газом Bonvida ",
+          "price": 199,
+          "size": "",
+          "note": "",
+          "qty": 1,
+          "batchId": "bmx3rn32j-mq0l"
+        },
+        {
+          "id": "beer-280",
+          "name": "Пиво за 280",
+          "price": 280,
+          "size": "",
+          "note": "Стелла алко",
+          "qty": 1,
+          "batchId": "bmx3rn32j-mq0l"
+        },
+        {
+          "id": "item-1795310786453",
+          "name": "Вода c газом Bonvida ",
+          "price": 199,
+          "size": "",
+          "note": "",
+          "qty": 1,
+          "batchId": "bmx3t07ia-d32e"
+        }
+      ]
+    }
+  ],
+  "closedTables": [
+    {
       "table": "1",
       "lastMsgId": 583,
       "orderNo": 2,
@@ -86,71 +158,11 @@
           "qty": 1,
           "batchId": "bmx3rp356-bf99"
         }
-      ]
+      ],
+      "discount": 100,
+      "closedAt": "2026-11-30T21:16:10.026Z",
+      "pay": "💵 Наличка"
     },
-    {
-      "table": "4",
-      "lastMsgId": 585,
-      "orderNo": 2,
-      "items": [
-        {
-          "id": "beer-280",
-          "name": "Пиво за 280",
-          "price": 280,
-          "size": "",
-          "note": "Стелла алко",
-          "qty": 1,
-          "batchId": "bmx3qq689-50wn"
-        },
-        {
-          "id": "item-1795310786453",
-          "name": "Вода c газом Bonvida ",
-          "price": 199,
-          "size": "",
-          "note": "",
-          "qty": 2,
-          "batchId": "bmx3qq689-50wn"
-        },
-        {
-          "id": "kalyan-two-flavors",
-          "name": "Кальян от двух вкусов",
-          "price": 2000,
-          "size": "",
-          "note": "Musthave-Мандарин Апельсин 50% + Musthave-Грейпфрут 50%",
-          "qty": 1,
-          "batchId": "bmx3qq689-50wn"
-        },
-        {
-          "id": "kalyan-standard",
-          "name": "Кальян Стандарт",
-          "price": 1500,
-          "size": "",
-          "note": "Musthave-Лесные Ягоды 100%",
-          "qty": 1,
-          "batchId": "bmx3qq689-50wn"
-        },
-        {
-          "id": "item-1795310786453",
-          "name": "Вода c газом Bonvida ",
-          "price": 199,
-          "size": "",
-          "note": "",
-          "qty": 1,
-          "batchId": "bmx3rn32j-mq0l"
-        },
-        {
-          "id": "beer-280",
-          "name": "Пиво за 280",
-          "price": 280,
-          "size": "",
-          "note": "Стелла алко",
-          "qty": 1,
-          "batchId": "bmx3rn32j-mq0l"
-        }
-      ]
-    }
-  ],
-  "closedTables": [
     {
       "table": "5",
       "lastMsgId": 581,
@@ -617,5 +629,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1796073347535
+  "updatedAt": 1796075546397
 }
