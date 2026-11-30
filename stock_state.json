@@ -2,9 +2,9 @@
   "stock": {
     "cheese-kosichka": 2,
     "item-1795311818077": 2,
-    "item-1795310786453": 3,
+    "item-1795310786453": 2,
     "pepsi": 19,
-    "beer-280": 138,
+    "beer-280": 137,
     "whiskey": 19,
     "vodka": 20,
     "wine-red": 1,
@@ -145,5 +145,5 @@
     "extra-17qjio": 200,
     "extra-1796013117807": 0
   },
-  "updatedAt": 1796071718561
+  "updatedAt": 1796073254259
 }
