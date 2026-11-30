@@ -932,8 +932,7 @@
             background: var(--accent-gradient); color: #000;
             border-color: transparent; font-weight: 700;
         }
-
-        #inv-overlay {
+              #inv-overlay {
             position: fixed; inset: 0; z-index: 220;
             background: rgba(0,0,0,0.8);
             display: none;
@@ -969,6 +968,12 @@
         /* НОВОЕ: слепой подсчёт — прячем «по учёту» */
         .inv-blind-on .inv-exp { visibility: hidden; }
 
+        .inv-move-btn {
+           background: none; border: none; color: #777; cursor: pointer;
+           padding: 0 2px; font-size: 0.9rem; line-height: 1;
+       }
+       .inv-move-btn:hover { color: var(--accent); }
+        
         .admin-move-btn {
             flex: 1; padding: 8px;
             background: none;
@@ -977,6 +982,7 @@
             border-radius: 8px;
             cursor: pointer; font-size: 0.85rem;
         }
+  
         .admin-move-btn:hover {
             border-color: var(--accent);
             color: var(--accent);
@@ -4999,6 +5005,41 @@ if (stockBtn) {
         if (ev.target === invOverlay) { invOverlay.style.display = 'none'; lockScroll(false); }
       });
 
+      // НОВОЕ: ручной порядок строк инвентаризации (запоминается между сверками)
+const INV_ORDER_KEY = 'lummu_inv_order';
+let invOrder = null;
+try { invOrder = JSON.parse(localStorage.getItem(INV_ORDER_KEY)) || null; } catch (e) { invOrder = null; }
+
+function saveInvOrder() {
+  localStorage.setItem(INV_ORDER_KEY, JSON.stringify(invOrder));
+}
+
+// перед перестроением панели запоминаем уже введённые цифры, чтобы не потерялись
+function captureInvInputs() {
+  const saved = {};
+  invOverlay.querySelectorAll('[data-inv-item], [data-inv-flavor]').forEach(inp => {
+    if (inp.value !== '') saved[inp.dataset.invItem || inp.dataset.invFlavor] = inp.value;
+  });
+  return saved;
+}
+function restoreInvInputs(saved) {
+  invOverlay.querySelectorAll('[data-inv-item], [data-inv-flavor]').forEach(inp => {
+    const key = inp.dataset.invItem || inp.dataset.invFlavor;
+    if (saved[key] !== undefined) inp.value = saved[key];
+  });
+}
+
+function moveInvRow(key, dir) {
+  const saved = captureInvInputs();
+  const i = invOrder.indexOf(key);
+  const j = i + dir;
+  if (i < 0 || j < 0 || j >= invOrder.length) return;
+  [invOrder[i], invOrder[j]] = [invOrder[j], invOrder[i]];
+  saveInvOrder();
+  openInventory();
+  restoreInvInputs(saved);
+}
+        
       function openInventory() {
         // НОВОЕ: порядок строк по значимости — самые дорогие первыми
         const menuTracked = menuItems
@@ -5012,6 +5053,19 @@ if (stockBtn) {
           const fb = (menuItems.flatMap(m => m.list || []).find(l => typeof l !== 'string' && l.name === b) || {}).price || 0;
           return fb - fa;
         });
+
+       // НОВОЕ: единый список строк с ключами и ручной порядок поверх сортировки
+        const rows = [
+          ...items.map(it => ({ key: 'item:' + it.id, it })),
+          ...flavorNames.map(fn => ({ key: 'flavor:' + fn, fn }))
+        ];
+        const keysNow = rows.map(r => r.key);
+        if (!Array.isArray(invOrder)) invOrder = keysNow;
+        invOrder = invOrder.filter(k => keysNow.includes(k));
+        keysNow.forEach(k => { if (!invOrder.includes(k)) invOrder.push(k); });
+        const byKey = {};
+        rows.forEach(r => { byKey[r.key] = r; });
+        const ordered = invOrder.map(k => byKey[k]);
 
         if (!items.length && !flavorNames.length) {
           alert('Учёт остатков не ведётся — сверять нечего. Начните вести остатки (🔢 на карточке), и они попадут в инвентаризацию.');
@@ -5027,24 +5081,33 @@ if (stockBtn) {
         invOverlay.innerHTML = `
           <div id="inv-panel">
             <h3>📋 Инвентаризация</h3>
-            <p class="mix-hint">Впишите сколько реально на полке. Пустое поле = пропустить позицию. Самые дорогие позиции — первыми.</p>
+            <p class="mix-hint">Впишите сколько реально на полке. Пустое поле = пропустить позицию. Строки двигайте стрелками ↑/↓ — порядок запомнится.</p>
             <!-- НОВОЕ: слепой подсчёт -->
             <label style="display:flex; align-items:center; gap:8px; font-size:0.9rem; margin-bottom:8px;">
               <input type="checkbox" id="inv-blind-toggle"> 🙈 Считать вслепую (спрятать «по учёту»)
             </label>
-            ${items.map(it => `
+             ${ordered.map(r => {
+              if (r.it) {
+                const it = r.it;
+                return `
               <div class="inv-row">
+                <button class="inv-move-btn" data-inv-move="${r.key}" data-dir="-1" title="Выше">↑</button>
+                <button class="inv-move-btn" data-inv-move="${r.key}" data-dir="1" title="Ниже">↓</button>
                 <span class="inv-name">${it.isExtra ? '📦 ' : ''}${esc(it.title)}${it.price ? ' <span style="color:#777;">· ' + it.price + ' ₽</span>' : ''}</span>
                 <span class="inv-exp">по учёту: ${fmtStock(stockOf(it.id), it.isExtra ? 'шт' : unitOf(it))}</span>
                 <input type="number" min="0" step="0.1" data-inv-item="${it.id}" placeholder="факт (${it.isExtra ? 'шт' : unitOf(it)})">
                 ${it.isExtra ? `<button class="inv-row-del" data-xid="${it.id}" title="Удалить позицию" style="background:none;border:none;color:#ff5a6a;cursor:pointer;font-size:0.95rem;padding:0 2px;">🗑</button>` : ''}
-              </div>`).join('')}
-            ${flavorNames.map(fn => `
+              </div>`; }
+              const fn = r.fn;
+              return `
               <div class="inv-row">
+                <button class="inv-move-btn" data-inv-move="${r.key}" data-dir="-1" title="Выше">↑</button>
+                <button class="inv-move-btn" data-inv-move="${r.key}" data-dir="1" title="Ниже">↓</button>
                 <span class="inv-name">🍃 ${esc(fn)}</span>
                 <span class="inv-exp">по учёту: ${flavorStock[fn]} порц.</span>
                 <input type="number" min="0" step="0.1" data-inv-flavor="${esc(fn)}" placeholder="факт (порц.)">
-              </div>`).join('')}
+              </div>`;
+            }).join('')}
             <button id="inv-excel-btn" class="mix-ghost" style="margin-top: 8px;">📊 Экспорт в Excel</button>
             <button id="inv-save-btn" class="mix-primary" style="margin-top: 12px;">✅ Сохранить и отправить отчёт</button>
             <button id="inv-close-btn" class="mix-ghost">← Закрыть</button>
@@ -5062,6 +5125,9 @@ if (stockBtn) {
           panel.classList.toggle('inv-blind-on', ev.target.checked);
         };
 
+        invOverlay.querySelectorAll('.inv-move-btn').forEach(btn => {
+          btn.onclick = () => moveInvRow(btn.dataset.invMove, Number(btn.dataset.dir));
+        });
         invOverlay.querySelector('#inv-close-btn').onclick = () => { invOverlay.style.display = 'none'; lockScroll(false); };
         invOverlay.querySelector('#inv-excel-btn').onclick = exportInventoryExcel;
         invOverlay.querySelector('#inv-save-btn').onclick = () => startInventoryReview(items, flavorNames);
