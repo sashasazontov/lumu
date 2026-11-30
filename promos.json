@@ -6,8 +6,8 @@
       "days": [
         3
       ],
-      "from": 16,
-      "to": 19,
+      "from": 19,
+      "to": 20,
       "categories": [
         "hookahs"
       ]
@@ -27,5 +27,5 @@
       ]
     }
   ],
-  "updatedAt": 1796050612183
+  "updatedAt": 1796050815654
 }
