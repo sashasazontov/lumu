@@ -3,7 +3,7 @@
     {
       "table": "5",
       "lastMsgId": 581,
-      "orderNo": 1,
+      "orderNo": 2,
       "items": [
         {
           "id": "kalyan-standard",
@@ -13,6 +13,15 @@
           "note": "Dark Side — Ананас Ментол Киви 100%",
           "qty": 1,
           "batchId": "bmx3k128u-yoj9"
+        },
+        {
+          "id": "tea-green",
+          "name": "Зелёный чай",
+          "price": 299,
+          "size": "700 мл",
+          "note": "",
+          "qty": 1,
+          "batchId": "bmx3kdd4w-zplj"
         }
       ]
     },
@@ -481,5 +490,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1796060676704
+  "updatedAt": 1796061043295
 }
