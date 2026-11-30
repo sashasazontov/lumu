@@ -1574,6 +1574,12 @@ button, .cat-btn, .nav-btn { touch-action: manipulation; } /* убирает з�
             <!-- НОВОЕ: минимальный остаток — при достижении позиция уходит в закупку заранее -->
             <label>Минимальный остаток (пусто = не следить; при остатке ≤ минимума — в закупку)</label>
             <input data-field="minStock" type="number" min="0" value="${it.minStock ?? ''}">
+            <label>Единица учёта (шт = поштучно, г/мл = развес/налив)</label>
+            <select data-field="unit">
+              <option value="">шт (поштучно)</option>
+              <option value="г" ${it.unit === 'г' ? 'selected' : ''}>граммы</option>
+              <option value="мл" ${it.unit === 'мл' ? 'selected' : ''}>миллилитры</option>
+            </select>
             <label>Описание</label>
             <textarea data-field="desc" rows="2">${esc(it.desc || '')}</textarea>
             <label>Подсказка в поле заметки (необязательно)</label>
@@ -2255,6 +2261,13 @@ button, .cat-btn, .nav-btn { touch-action: manipulation; } /* убирает з�
         const n = stockCounts[id];
         return (typeof n === 'number' && n >= 0) ? n : null;
       }
+
+       function unitOf(it) {
+       return (it && it.unit) ? it.unit : 'шт';
+     }
+      function fmtStock(n, unit) {
+      return unit === 'шт' ? n : (Math.round(n * 10) / 10) + ' ' + unit;
+    }
 
       // prevN — остаток ДО изменения (для проверки минимума); можно не передавать
       function applyStockAutoState(it, prevN) {
@@ -3960,7 +3973,7 @@ button, .cat-btn, .nav-btn { touch-action: manipulation; } /* убирает з�
                 ${getRole() === 'admin' && it.price && stockOf(it.id) !== null ? `
                   <div class="stock-row">
                     <button class="stock-btn" data-stock-dec="${it.id}">−</button>
-                    <span>${stockOf(it.id) === 0 ? '🚫 стоп' : (isLowStock(it.id) ? '⚠ ' : '') + stockOf(it.id) + (stockMinOf(it.id) !== null ? '/' + stockMinOf(it.id) : '') + ' осталось'}</span>
+                    <span>${stockOf(it.id) === 0 ? '🚫 стоп' : (isLowStock(it.id) ? '⚠ ' : '') + fmtStock(stockOf(it.id), unitOf(it)) + (stockMinOf(it.id) !== null ? ' / мин ' + fmtStock(stockMinOf(it.id), unitOf(it)) : '')}</span>
                     <button class="stock-btn" data-stock-inc="${it.id}">+</button>
                     <button class="stock-off-btn" data-stock-off="${it.id}" title="Убрать учёт остатка">✕</button>
                     <button class="writeoff-btn" data-writeoff="${it.id}" title="Списать с причиной">📉</button>
@@ -4056,21 +4069,22 @@ button, .cat-btn, .nav-btn { touch-action: manipulation; } /* убирает з�
         );
       }
 
-      function stockControlHtml(it) {
-        if (stockOf(it.id) === null) {
-          return `<button class="stock-enable-btn" data-id="${it.id}">🔢 Вести остаток</button>`;
-        }
-        const min = stockMinOf(it.id);
-        const n = stockOf(it.id);
-        const label = n === 0 ? '🚫 стоп' : (isLowStock(it.id) ? '⚠ ' : '') + n + (min !== null ? '/' + min : '') + ' осталось';
-        return `<div class="stock-row">
-          <button class="stock-btn" data-stock-dec="${it.id}">−</button>
-          <span>${label}</span>
-          <button class="stock-btn" data-stock-inc="${it.id}">+</button>
-          <button class="stock-off-btn" data-stock-off="${it.id}" title="Убрать учёт">✕</button>
-          <button class="writeoff-btn" data-writeoff="${it.id}" title="Списать с причиной">📉</button>
-        </div>`;
-      }
+function stockControlHtml(it) {
+  if (stockOf(it.id) === null) {
+    return `<button class="stock-enable-btn" data-id="${it.id}">🔢 Вести остаток</button>`;
+  }
+  const min = stockMinOf(it.id);
+  const n = stockOf(it.id);
+  const unit = unitOf(it);
+  const label = n === 0 ? '🚫 стоп' : (isLowStock(it.id) ? '⚠ ' : '') + fmtStock(n, unit) + (min !== null ? ' / мин ' + fmtStock(min, unit) : '');
+  return `<div class="stock-row">
+    <button class="stock-btn" data-stock-dec="${it.id}">−</button>
+    <span>${label}</span>
+    <button class="stock-btn" data-stock-inc="${it.id}">+</button>
+    <button class="stock-off-btn" data-stock-off="${it.id}" title="Убрать учёт">✕</button>
+    <button class="writeoff-btn" data-writeoff="${it.id}" title="Списать с причиной">📉</button>
+  </div>`;
+}
 
       function refreshStockUI(it) {
         document.querySelectorAll(`.item-card[data-id="${it.id}"]`).forEach(card => {
@@ -4084,39 +4098,52 @@ button, .cat-btn, .nav-btn { touch-action: manipulation; } /* убирает з�
         });
       }
 
-      // === ДЕЛЕГИРОВАНИЕ КЛИКОВ ===
-      document.addEventListener('click', (e) => {
-        const stockEnable = e.target.closest('.stock-enable-btn');
-        if (stockEnable) {
-          const it = menuItems.find(i => i.id === stockEnable.dataset.id);
-          if (!it) return;
-          const raw = prompt('Сколько порций «' + it.title + '» сейчас в наличии?');
-          if (raw === null) return;
-          const n = parseInt(String(raw).replace(/\D/g, ''), 10);
-          if (isNaN(n) || n < 0) return;
-          const prevN = stockOf(it.id);
-          stockCounts[it.id] = n;
-          saveStockState();
-          applyStockAutoState(it, prevN);
-          refreshStockUI(it);
-          updateCartButtons();
-          return;
-        }
+      // ДЕЛЕГИРОВАНИЕ КЛИКОВ
+const stockEnable = e.target.closest('.stock-enable-btn');
+if (stockEnable) {
+  const it = menuItems.find(i => i.id === stockEnable.dataset.id);
+  if (!it) return;
+  const unit0 = unitOf(it);
+  const raw = prompt(unit0 === 'шт'
+    ? 'Сколько штук «' + it.title + '» сейчас в наличии?'
+    : 'Сколько ' + unit0 + ' «' + it.title + '» сейчас в наличии? (можно с десятичной: 350,5)');
+  if (raw === null) return;
+  if (!String(raw).trim()) return;
+  const n = Math.max(parseFloat(String(raw).replace(',', '.')) || 0, 0);
+  if (isNaN(n) || n < 0) return;
+  const prevN = stockOf(it.id);
+  stockCounts[it.id] = n;
+  saveStockState();
+  applyStockAutoState(it, prevN);
+  refreshStockUI(it);
+  updateCartButtons();
+  return;
+}
 
-        const stockBtn = e.target.closest('.stock-btn');
-        if (stockBtn) {
-          const id = stockBtn.dataset.stockDec || stockBtn.dataset.stockInc;
-          const it = menuItems.find(i => i.id === id);
-          if (!it) return;
-          const n = stockOf(id);
-          if (n === null) return;
-          stockCounts[id] = Math.max(n + (stockBtn.dataset.stockInc ? 1 : -1), 0);
-          saveStockState();
-          applyStockAutoState(it, n); // n — остаток до изменения
-          refreshStockUI(it);
-          updateCartButtons();
-          return;
-        }
+const stockBtn = e.target.closest('.stock-btn');
+if (stockBtn) {
+  const id = stockBtn.dataset.stockDec || stockBtn.dataset.stockInc;
+  const it = menuItems.find(i => i.id === id);
+  if (!it) return;
+  const n = stockOf(id);
+  if (n === null) return;
+  const unit = unitOf(it);
+  let delta = stockBtn.dataset.stockInc ? 1 : -1;
+  if (unit !== 'шт') {
+    const raw = prompt(`На сколько ${unit} изменить остаток «${it.title}»? (например, 250 или −150)`, '10');
+    if (raw === null) return;
+    const signed = parseFloat(String(raw).replace(',', '.')) || 0;
+    if (!signed) return;
+    delta = signed;
+  }
+  stockCounts[id] = Math.max(n + delta, 0);
+  saveStockState();
+  applyStockAutoState(it, n);
+  refreshStockUI(it);
+  updateCartButtons();
+  return;
+}
+ 
 
         const stockOff = e.target.closest('.stock-off-btn');
         if (stockOff) {
@@ -4141,9 +4168,9 @@ button, .cat-btn, .nav-btn { touch-action: manipulation; } /* убирает з�
         if (wBtn) {
           const it = menuItems.find(i => i.id === wBtn.dataset.writeoff);
           if (!it) return;
-          const raw = prompt('Сколько порций «' + it.title + '» списать?', '1');
+          const raw = prompt('Сколько ' + unitOf(it) + ' «' + it.title + '» списать?', unitOf(it) === 'шт' ? '1' : '');
           if (raw === null) return;
-          const qty = parseInt(String(raw).replace(/\D/g, ''), 10);
+          const qty = Math.abs(parseFloat(String(raw).replace(',', '.')) || 0);
           if (isNaN(qty) || qty <= 0) return;
           const reason = (prompt('Причина списания:\n1 — разбито\n2 — брак\n3 — гости\n4 — дегустация\n(введите 1–4 или своё слово)', '1') || '1').trim();
           const map = { '1': 'разбито', '2': 'брак', '3': 'гости', '4': 'дегустация' };
@@ -5007,8 +5034,8 @@ button, .cat-btn, .nav-btn { touch-action: manipulation; } /* убирает з�
             ${items.map(it => `
               <div class="inv-row">
                 <span class="inv-name">${it.isExtra ? '📦 ' : ''}${esc(it.title)}${it.price ? ' <span style="color:#777;">· ' + it.price + ' ₽</span>' : ''}</span>
-                <span class="inv-exp">по учёту: ${stockOf(it.id)}</span>
-                <input type="number" min="0" data-inv-item="${it.id}" placeholder="факт">
+                <span class="inv-exp">по учёту: ${fmtStock(stockOf(it.id), it.isExtra ? 'шт' : unitOf(it))}</span>
+                <input type="number" min="0" step="0.1" data-inv-item="${it.id}" placeholder="факт (${it.isExtra ? 'шт' : unitOf(it)})">
                 ${it.isExtra ? `<button class="inv-row-del" data-xid="${it.id}" title="Удалить позицию" style="background:none;border:none;color:#ff5a6a;cursor:pointer;font-size:0.95rem;padding:0 2px;">🗑</button>` : ''}
               </div>`).join('')}
             ${flavorNames.map(fn => `
