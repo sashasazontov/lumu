@@ -4098,6 +4098,7 @@ function stockControlHtml(it) {
         });
       }
 
+document.addEventListener('click', (e) => {        
       // ДЕЛЕГИРОВАНИЕ КЛИКОВ
 const stockEnable = e.target.closest('.stock-enable-btn');
 if (stockEnable) {
@@ -5161,17 +5162,20 @@ if (stockBtn) {
         invOverlay.querySelector('#inv-panel').innerHTML = `
           <h3>🔍 Повторная проверка</h3>
           <p class="mix-hint">Проверьте расхождения ещё раз — опечатка «2 вместо 12» ловится именно здесь. Значения можно поправить, затем подтвердить.</p>
-          ${mism.map((i, k) => `
+           ${mism.map((i, k) => {
+            const itR = menuItems.find(x => x.id === i.id) || extraItems.find(x => x.id === i.id);
+            const uR = itR && itR.isExtra !== true ? unitOf(itR) : 'шт';
+            return `
             <div class="inv-row">
               <span class="inv-name">${esc(i.name)}</span>
-              <span class="inv-exp">по учёту: ${i.expected}</span>
-              <input type="number" min="0" data-rev-item="${k}" value="${i.actual}">
-            </div>`).join('')}
+              <span class="inv-exp">по учёту: ${fmtStock(i.expected, uR)}</span>
+              <input type="number" min="0" step="0.1" data-rev-item="${k}" value="${i.actual}" placeholder="факт (${uR})">
+            </div>`; }).join('')}
           ${mismF.map((i, k) => `
             <div class="inv-row">
               <span class="inv-name">🍃 ${esc(i.name)}</span>
               <span class="inv-exp">по учёту: ${i.expected}</span>
-              <input type="number" min="0" data-rev-flavor="${k}" value="${i.actual}">
+              <input type="number" min="0" step="0.1" data-rev-flavor="${k}" value="${i.actual}">
             </div>`).join('')}
           <div class="inv-hist">Расхождений: ${mism.length + mismF.length} · возможная недостача ~${loss.toLocaleString('ru-RU')} ₽</div>
           <button id="inv-confirm-btn" class="mix-primary" style="margin-top: 12px;">✅ Всё верно — сохранить</button>
