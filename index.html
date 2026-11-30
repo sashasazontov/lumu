@@ -1118,6 +1118,8 @@ button, .cat-btn, .nav-btn { touch-action: manipulation; } /* убирает з�
                 <button id="loss-stats-btn" style="display: none;">💸 Потери по месяцам</button><!-- НОВОЕ -->
                 <button id="export-report-btn" style="display: none;">📄 Скачать отчёт</button>
                 <button id="inventory-btn" style="display: none;">📋 Инвентаризация</button>
+                <button id="checklist-open-btn" style="display: none;">✅ Чек-лист открытия</button>
+                <button id="checklist-close-btn" style="display: none;">✅ Чек-лист закрытия</button>
                 <button id="week-finalize-btn" style="display: none;">📋 Свести неделю</button>
                 <button id="shift-close-btn" style="display: none;">🌙 Закрыть смену</button>
                 <button id="shift-open-btn" style="display: none;">🌅 Открыть смену</button>
@@ -1518,6 +1520,8 @@ button, .cat-btn, .nav-btn { touch-action: manipulation; } /* убирает з�
         document.getElementById('shift-close-btn').style.display = 'block';
         document.getElementById('shift-open-btn').style.display = 'block';
         document.getElementById('archive-cleanup-btn').style.display = admin ? 'block' : 'none';
+        document.getElementById('checklist-open-btn').style.display = 'block';
+        document.getElementById('checklist-close-btn').style.display = 'block';
         if (!localStorage.getItem('lummu_gh_token')) {
           const t = prompt('Для синхронизации столов нужен GitHub-токен (вводится один раз):');
           if (t && t.trim().startsWith('github_pat_')) localStorage.setItem('lummu_gh_token', t.trim());
@@ -2970,6 +2974,7 @@ button, .cat-btn, .nav-btn { touch-action: manipulation; } /* убирает з�
 
         writeShiftOpen({ shiftOpenAt: new Date().toISOString(), openedBy: clean, startCash }, log);
         shiftStatusCache = { open: null, ts: 0 };
+         if (confirm('Заполнить чек-лист открытия смены?')) showChecklistOverlay('open');
       }
 
       function writeShiftOpen(entry, logArr) {
@@ -3032,6 +3037,121 @@ button, .cat-btn, .nav-btn { touch-action: manipulation; } /* убирает з�
           .catch(e => alert('Смена объявлена в Telegram, но не сохранена в журнале: ' + e));
       }
 
+     // === ЧЕК-ЛИСТ ОТКРЫТИЯ/ЗАКРЫТИЯ СМЕНЫ ===
+      const CHECKLIST_OPEN = [
+        'Столы и пепельницы чистые',
+        'Кальяны помыты и собраны',
+        'Чайники налиты, чай заварен',
+        'Стоп-листы проверены',
+        'Размен в кассе'
+      ];
+      const CHECKLIST_CLOSE = [
+        'Кальяны помыты',
+        'Столы протёрты, пепельницы вынесены',
+        'Стоп-листы обновлены',
+        'Остатки поправлены по факту',
+        'Касса сверена'
+      ];
+
+      const checkOverlay = document.createElement('div');
+      checkOverlay.id = 'check-overlay';
+      checkOverlay.style.cssText = 'position:fixed; inset:0; z-index:215; background:rgba(0,0,0,0.8); display:none; align-items:center; justify-content:center; padding:1rem;';
+      document.body.appendChild(checkOverlay);
+      checkOverlay.addEventListener('click', (ev) => {
+        if (ev.target === checkOverlay) { checkOverlay.style.display = 'none'; lockScroll(false); }
+      });
+
+      function showChecklistOverlay(type) {
+        const list = type === 'open' ? CHECKLIST_OPEN : CHECKLIST_CLOSE;
+        const title = type === 'open' ? '🌅 Чек-лист открытия смены' : '🌙 Чек-лист закрытия смены';
+        checkOverlay.innerHTML = `
+          <div style="background: var(--card-dark); border:1px solid rgba(255,255,255,0.12); border-radius:16px; padding:1.5rem; max-width:480px; width:100%; max-height:85vh; overflow-y:auto;">
+            <h3 style="color: var(--accent); margin-bottom:8px;">${title}</h3>
+            <p class="mix-hint">Отметьте, что уже сделано. Незаполненные пункты уйдут в Telegram и журнал как «не отмечено».</p>
+            ${list.map((s, i) => `
+              <label style="display:flex; align-items:center; gap:8px; padding:8px 0; border-bottom:1px solid rgba(255,255,255,0.06); font-size:0.95rem; cursor:pointer;">
+                <input type="checkbox" data-check-i="${i}"> ${esc(s)}
+              </label>`).join('')}
+            <button id="check-save-btn" class="mix-primary" style="margin-top:12px;">✅ Сохранить и отправить</button>
+            <button id="check-close-btn" class="mix-ghost">← Закрыть без сохранения</button>
+          </div>`;
+        checkOverlay.querySelector('#check-save-btn').onclick = () => saveChecklist(type, list);
+        checkOverlay.querySelector('#check-close-btn').onclick = () => {
+          checkOverlay.style.display = 'none'; lockScroll(false);
+        };
+        lockScroll(true);
+        checkOverlay.style.display = 'flex';
+      }
+
+      async function saveChecklist(type, list) {
+        const done = [];
+        checkOverlay.querySelectorAll('[data-check-i]').forEach(cb => {
+          if (cb.checked) done.push(list[+cb.dataset.checkI]);
+        });
+        const missed = list.filter(s => !done.includes(s));
+
+        const role = getRole() || await askRole();
+        if (!role) return;
+        const name = (prompt('Кто заполняет чек-лист? (имя):') || '').trim() || role;
+        checkOverlay.style.display = 'none';
+        lockScroll(false);
+
+        const entry = {
+          checklistAt: new Date().toISOString(),
+          type,
+          by: name,
+          done,
+          missed
+        };
+
+        const label = type === 'open' ? 'открытия' : 'закрытия';
+        const icon = type === 'open' ? '🌅' : '🌙';
+        const time = new Date().toLocaleTimeString('ru-RU', { hour: '2-digit', minute: '2-digit' });
+        tgSend(icon + ' Чек-лист ' + label + ' смены — ' + done.length + '/' + list.length + '\n' +
+          done.map(s => '✅ ' + s).join('\n') +
+          (missed.length ? '\n' + missed.map(s => '✗ ' + s).join('\n') : '') +
+          '\n👤 ' + name + ' · 🕐 ' + time);
+
+        writeChecklistToJournal(entry);
+      }
+
+      function writeChecklistToJournal(entry) {
+        let headers = ghLogHeaders();
+        if (!headers) {
+          const t = prompt('Для сохранения чек-листа нужен GitHub-токен (вводится один раз):');
+          if (!t || !t.trim().startsWith('github_pat_')) {
+            alert('Чек-лист объявлен в Telegram, но в журнал не записан — нужен GitHub-токен.');
+            return;
+          }
+          localStorage.setItem('lummu_gh_token', t.trim());
+          headers = ghLogHeaders();
+        }
+        const api = `https://api.github.com/repos/${GH_REPO}/contents/${GH_LOG}`;
+        fetch(api + `?ref=${GH_BRANCH}`, { headers })
+          .then(r => r.json())
+          .then(file => {
+            let logArr = [];
+            try {
+              const bytes = Uint8Array.from(atob(file.content), c => c.charCodeAt(0));
+              logArr = JSON.parse(new TextDecoder().decode(bytes));
+            } catch (e) {}
+            logArr.unshift(entry);
+            if (logArr.length > 500) logArr = logArr.slice(0, 500);
+            lastLogSha = file.sha;
+            return fetch(api, {
+              method: 'PUT',
+              headers: { ...headers, 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                message: 'Чек-лист смены',
+                content: btoa(unescape(encodeURIComponent(JSON.stringify(logArr, null, 2)))),
+                branch: GH_BRANCH,
+                sha: file.sha
+              })
+            });
+          })
+          .catch(e => console.warn('Чек-лист не записался в журнал:', e));
+      }
+        
       // === ЗАКРЫТИЕ СМЕНЫ ===
       function shiftClosePoint(log) {
         let last = 0;
@@ -3112,6 +3232,18 @@ button, .cat-btn, .nav-btn { touch-action: manipulation; } /* убирает з�
         }
         text += `💵 Выручка: ${revenue.toLocaleString('ru-RU')} ₽\n`;
         text += `🪑 Столов закрыто: ${rows.length}\n`;
+
+        const openCheck = log.find(e => e && e.checklistAt && e.type === 'open' && new Date(e.checklistAt).getTime() > since);
+        if (openCheck) {
+          text += `✅ Чек-лист открытия: ${openCheck.done.length}/${CHECKLIST_OPEN.length}`;
+          if (openCheck.missed && openCheck.missed.length) {
+            text += ` · не отмечено: ${openCheck.missed.join(', ')}`;
+          }
+          text += `\n👤 Заполнил(а): ${openCheck.by || '—'}\n`;
+        } else if (rows.length) {
+          text += `⚠️ Чек-лист открытия не заполнялся\n`;
+        }
+
         const erasedMarks = log.filter(e => e && e.undoOf && new Date(e.undoOf).getTime() > since);
         if (erasedMarks.length) {
           text += `🗑 Стёрто из отчётов: ${erasedMarks.length} — столы: ${[...new Set(erasedMarks.map(e => e.table))].join(', ')}\n`;
@@ -3145,7 +3277,8 @@ button, .cat-btn, .nav-btn { touch-action: manipulation; } /* убирает з�
 
         Promise.all(parts.map(p => tgSend(p))).then(results => {
           if (results.every(r => r.ok)) {
-            writeShiftClose();
+             writeShiftClose();
+            if (confirm('Заполнить чек-лист закрытия смены?')) showChecklistOverlay('close');
           } else {
             alert('Не удалось отправить: ' + ((results.find(r => !r.ok) || {}).description || 'ошибка'));
           }
