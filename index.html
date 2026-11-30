@@ -5042,8 +5042,8 @@ if (stockBtn) {
             ${flavorNames.map(fn => `
               <div class="inv-row">
                 <span class="inv-name">🍃 ${esc(fn)}</span>
-                <span class="inv-exp">по учёту: ${flavorStock[fn]}</span>
-                <input type="number" min="0" data-inv-flavor="${esc(fn)}" placeholder="факт">
+                <span class="inv-exp">по учёту: ${flavorStock[fn]} порц.</span>
+                <input type="number" min="0" step="0.1" data-inv-flavor="${esc(fn)}" placeholder="факт (порц.)">
               </div>`).join('')}
             <button id="inv-excel-btn" class="mix-ghost" style="margin-top: 8px;">📊 Экспорт в Excel</button>
             <button id="inv-save-btn" class="mix-primary" style="margin-top: 12px;">✅ Сохранить и отправить отчёт</button>
@@ -5228,15 +5228,19 @@ if (stockBtn) {
         const money = (arr) => arr.reduce((s, i) => i.diff < 0 && i.price ? s + Math.abs(i.diff) * i.price : s, 0);
         const loss = money(invItems) + money(invFlavors);
 
-        let text = `📋 Инвентаризация — ${new Date().toLocaleDateString('ru-RU')} ${new Date().toLocaleTimeString('ru-RU', { hour: '2-digit', minute: '2-digit' })}\n\n`;
-        const line = (i) => `• ${i.name}: по учёту ${i.expected}, факт ${i.actual} → ` +
-          (i.diff < 0 ? `❗ недостача ${Math.abs(i.diff)}` : `📈 излишек +${i.diff}`) +
-          (i.diff < 0 && i.price ? ` (~${(Math.abs(i.diff) * i.price).toLocaleString('ru-RU')} ₽)` : '');
+ let text = `📋 Инвентаризация — ${new Date().toLocaleDateString('ru-RU')} ${new Date().toLocaleTimeString('ru-RU', { hour: '2-digit', minute: '2-digit' })}\n\n`;
+    const line = (i, isFlavor) => {
+     const itL = isFlavor ? null : (menuItems.find(x => x.id === i.id) || extraItems.find(x => x.id === i.id));
+     const uL = isFlavor ? 'порц.' : (itL && itL.isExtra !== true ? unitOf(itL) : 'шт');
+      return `• ${i.name}: по учёту ${fmtStock(i.expected, uL)}, факт ${fmtStock(i.actual, uL)} → ` +
+        (i.diff < 0 ? `❗ недостача ${fmtStock(Math.abs(i.diff), uL)}` : `📈 излишек +${fmtStock(i.diff, uL)}`) +
+        (i.diff < 0 && i.price ? ` (~${(Math.abs(i.diff) * i.price).toLocaleString('ru-RU')} ₽)` : '');
+        };
         const mism = invItems.filter(i => i.diff !== 0);
         const mismF = invFlavors.filter(i => i.diff !== 0);
         if (mism.length || mismF.length) {
-          text += mism.length ? `Позиции:\n${mism.map(line).join('\n')}\n` : '';
-          text += mismF.length ? `Вкусы:\n${mismF.map(line).join('\n')}\n` : '';
+          text += mism.length ? `Позиции:\n${mism.map(i => line(i, false)).join('\n')}\n` : '';
+          text += mismF.length ? `Вкусы:\n${mismF.map(i => line(i, true)).join('\n')}\n` : '';
           text += `\n📉 Суммарная недостача: ${loss.toLocaleString('ru-RU')} ₽`;
         } else {
           text += '✅ Всё сошлось — расхождений нет 🎉';
