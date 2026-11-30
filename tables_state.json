@@ -53,7 +53,7 @@
     {
       "table": "4",
       "lastMsgId": 585,
-      "orderNo": 1,
+      "orderNo": 2,
       "items": [
         {
           "id": "beer-280",
@@ -90,6 +90,24 @@
           "note": "Musthave-Лесные Ягоды 100%",
           "qty": 1,
           "batchId": "bmx3qq689-50wn"
+        },
+        {
+          "id": "item-1795310786453",
+          "name": "Вода c газом Bonvida ",
+          "price": 199,
+          "size": "",
+          "note": "",
+          "qty": 1,
+          "batchId": "bmx3rn32j-mq0l"
+        },
+        {
+          "id": "beer-280",
+          "name": "Пиво за 280",
+          "price": 280,
+          "size": "",
+          "note": "Стелла алко",
+          "qty": 1,
+          "batchId": "bmx3rn32j-mq0l"
         }
       ]
     }
@@ -533,5 +551,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1796071718548
+  "updatedAt": 1796073254254
 }
