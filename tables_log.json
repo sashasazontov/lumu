@@ -1,5 +1,24 @@
 [
   {
+    "table": "4",
+    "lastMsgId": 577,
+    "orderNo": 2,
+    "items": [
+      {
+        "id": "kalyan-standard",
+        "name": "Кальян Стандарт",
+        "price": 1700,
+        "size": "",
+        "note": "Dark Side — Redberry 100%",
+        "qty": 1,
+        "batchId": "bmx3eeghq-kjs6"
+      }
+    ],
+    "guests": 2,
+    "closedAt": "2026-11-30T17:41:19.994Z",
+    "pay": "💳 Перевод"
+  },
+  {
     "checklistAt": "2026-11-30T14:34:23.957Z",
     "type": "open",
     "by": "Александр",
