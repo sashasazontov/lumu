@@ -1,0 +1,31 @@
+{
+  "promos": [
+    {
+      "title": "Счастливые часы",
+      "discount": 10,
+      "days": [
+        3
+      ],
+      "from": 16,
+      "to": 19,
+      "categories": [
+        "hookahs"
+      ]
+    },
+    {
+      "title": "Ночные кальяны",
+      "discount": 10,
+      "days": [
+        0,
+        5,
+        6
+      ],
+      "from": 22,
+      "to": 24,
+      "categories": [
+        "hookahs"
+      ]
+    }
+  ],
+  "updatedAt": 1796050612183
+}
