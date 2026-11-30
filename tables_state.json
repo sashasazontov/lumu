@@ -15,6 +15,22 @@
           "batchId": "bmx3eeghq-kjs6"
         }
       ]
+    },
+    {
+      "table": "5",
+      "lastMsgId": 581,
+      "orderNo": 1,
+      "items": [
+        {
+          "id": "kalyan-standard",
+          "name": "Кальян Стандарт",
+          "price": 1700,
+          "size": "",
+          "note": "Dark Side — Ананас Ментол Киви 100%",
+          "qty": 1,
+          "batchId": "bmx3k128u-yoj9"
+        }
+      ]
     }
   ],
   "closedTables": [
@@ -437,5 +453,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1796051016617
+  "updatedAt": 1796060469422
 }
