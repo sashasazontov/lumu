@@ -1,5 +1,6 @@
 {
-  "tables": [
+  "tables": [],
+  "closedTables": [
     {
       "table": "1 Алик",
       "lastMsgId": 599,
@@ -23,10 +24,12 @@
           "qty": 1,
           "batchId": "bmx4yp9d2-nz05"
         }
-      ]
-    }
-  ],
-  "closedTables": [
+      ],
+      "discount": 100,
+      "guests": 1,
+      "closedAt": "2026-12-01T19:06:58.929Z",
+      "pay": "💵 Наличка"
+    },
     {
       "table": "4",
       "lastMsgId": 585,
@@ -657,5 +660,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1796145579216
+  "updatedAt": 1796152020431
 }
