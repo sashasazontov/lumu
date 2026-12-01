@@ -1,5 +1,38 @@
 {
-  "tables": [],
+  "tables": [
+    {
+      "table": "2",
+      "lastMsgId": 601,
+      "orderNo": 1,
+      "items": [
+        {
+          "id": "kalyan-standard",
+          "name": "Кальян Стандарт",
+          "price": 1500,
+          "size": "",
+          "note": "Musthave-Арбуз Виноград и Чернослив 100%",
+          "qty": 1,
+          "batchId": "bmx52jrnj-gwmo"
+        }
+      ]
+    },
+    {
+      "table": "6",
+      "lastMsgId": 602,
+      "orderNo": 1,
+      "items": [
+        {
+          "id": "kalyan-standard",
+          "name": "Кальян Стандарт",
+          "price": 1500,
+          "size": "",
+          "note": "Musthave-Лесные Ягоды 99% + Musthave-Освежающая Мята 1%",
+          "qty": 1,
+          "batchId": "bmx5472al-nqwt"
+        }
+      ]
+    }
+  ],
   "closedTables": [
     {
       "table": "1 Алик",
@@ -660,5 +693,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1796152020431
+  "updatedAt": 1796154808381
 }
