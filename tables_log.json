@@ -1,5 +1,33 @@
 [
   {
+    "table": "6",
+    "lastMsgId": 602,
+    "orderNo": 2,
+    "items": [
+      {
+        "id": "kalyan-standard",
+        "name": "Кальян Стандарт",
+        "price": 1500,
+        "size": "",
+        "note": "Musthave-Лесные Ягоды 99% + Musthave-Освежающая Мята 1%",
+        "qty": 1,
+        "batchId": "bmx5472al-nqwt"
+      },
+      {
+        "id": "tea-green",
+        "name": "Зелёный чай",
+        "price": 299,
+        "size": "700 мл",
+        "note": "",
+        "qty": 1,
+        "batchId": "bmx56vbkx-e7tg"
+      }
+    ],
+    "guests": 1,
+    "closedAt": "2026-12-01T21:42:41.775Z",
+    "pay": "💵 Наличка"
+  },
+  {
     "undoOf": "2026-12-01T21:39:02.464Z",
     "table": "6",
     "undoAt": "2026-12-01T21:39:30.498Z"
