@@ -40,6 +40,31 @@
           "batchId": "bmx56vbkx-e7tg"
         }
       ]
+    },
+    {
+      "table": "5",
+      "lastMsgId": 604,
+      "orderNo": 1,
+      "items": [
+        {
+          "id": "tea-black",
+          "name": "Чёрный чай",
+          "price": 299,
+          "size": "700 мл",
+          "note": "",
+          "qty": 1,
+          "batchId": "bmx56w1k7-efjn"
+        },
+        {
+          "id": "kalyan-standard",
+          "name": "Кальян Стандарт",
+          "price": 1700,
+          "size": "",
+          "note": "Dark Side — Персик 100%",
+          "qty": 1,
+          "batchId": "bmx56w1k7-efjn"
+        }
+      ]
     }
   ],
   "closedTables": [
@@ -702,5 +727,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1796159299346
+  "updatedAt": 1796159333130
 }
