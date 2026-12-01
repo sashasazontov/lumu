@@ -1,5 +1,31 @@
 {
-  "tables": [],
+  "tables": [
+    {
+      "table": "1 Алик",
+      "lastMsgId": 599,
+      "orderNo": 1,
+      "items": [
+        {
+          "id": "kalyan-standard",
+          "name": "Кальян Стандарт",
+          "price": 1500,
+          "size": "",
+          "note": "Musthave-Мандарин Апельсин 50% + Musthave-Грейпфрут 50%",
+          "qty": 1,
+          "batchId": "bmx4yp9d2-nz05"
+        },
+        {
+          "id": "coca-cola",
+          "name": "Coca‑Cola",
+          "price": 250,
+          "size": "",
+          "note": "",
+          "qty": 1,
+          "batchId": "bmx4yp9d2-nz05"
+        }
+      ]
+    }
+  ],
   "closedTables": [
     {
       "table": "4",
@@ -631,5 +657,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1796079897983
+  "updatedAt": 1796145579216
 }
