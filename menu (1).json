@@ -1168,7 +1168,7 @@
           "price": 200
         },
         {
-          "name": "Dark Side — Tropic Ray"
+          "name": "Dark Side — Tropic Ray",
           "price": 200
         },
         {
@@ -1272,7 +1272,8 @@
           "price": 200
         },
         {
-          "name": "Dark Side — Tropic Ray"
+          "name": "Dark Side — Tropic Ray",
+          "price": 200
         },
         {
           "name": "Dark Side — Redberry",
@@ -1351,6 +1352,10 @@
         {
           "name": "Dark Side — Манго",
           "price": 200
+        },
+        {
+          "name": "Dark Side — Tropic Ray",
+          "price": 200 
         },
         {
           "name": "Dark Side — Персик",
@@ -1457,7 +1462,8 @@
           "price": 200
         },
         {
-          "name": "Dark Side — Tropic Ray"
+          "name": "Dark Side — Tropic Ray",
+          "price": 200
         },
         {
           "name": "Dark Side — Redberry",
