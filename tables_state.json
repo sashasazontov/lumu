@@ -1,5 +1,22 @@
 {
-  "tables": [],
+  "tables": [
+    {
+      "table": "6",
+      "lastMsgId": 619,
+      "orderNo": 1,
+      "items": [
+        {
+          "id": "kalyan-standard",
+          "name": "Кальян Стандарт",
+          "price": 1500,
+          "size": "",
+          "note": "Musthave-Арбуз 100%",
+          "qty": 1,
+          "batchId": "bmx7xoia6-z2g8"
+        }
+      ]
+    }
+  ],
   "closedTables": [
     {
       "table": "5",
@@ -735,5 +752,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1796167467118
+  "updatedAt": 1796325264263
 }
