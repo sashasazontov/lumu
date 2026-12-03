@@ -3,7 +3,7 @@
     {
       "table": "1 алик и друг 100% скидка",
       "lastMsgId": 621,
-      "orderNo": 2,
+      "orderNo": 3,
       "items": [
         {
           "id": "shot-hiroshima",
@@ -85,6 +85,15 @@
           "note": "",
           "qty": 2,
           "batchId": "bmx85dun8-1mrj"
+        },
+        {
+          "id": "shot-pilot",
+          "name": "Пилот",
+          "price": 349,
+          "size": "60 мл",
+          "note": "",
+          "qty": 2,
+          "batchId": "bmx863qz2-56vh"
         }
       ]
     }
@@ -843,5 +852,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1796338203212
+  "updatedAt": 1796339411055
 }
