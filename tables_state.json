@@ -15,6 +15,85 @@
           "batchId": "bmx7xoia6-z2g8"
         }
       ]
+    },
+    {
+      "table": "1 алик и друг 100% скидка",
+      "lastMsgId": null,
+      "orderNo": 1,
+      "items": [
+        {
+          "id": "shot-hiroshima",
+          "name": "Хиросима",
+          "price": 349,
+          "size": "60 мл",
+          "note": "",
+          "qty": 2,
+          "batchId": "bmx83n86w-vylx"
+        },
+        {
+          "id": "shot-b52",
+          "name": "Б-52",
+          "price": 349,
+          "size": "60 мл",
+          "note": "",
+          "qty": 5,
+          "batchId": "bmx83n86w-vylx"
+        },
+        {
+          "id": "shot-b53",
+          "name": "Б-53",
+          "price": 349,
+          "size": "50 мл",
+          "note": "",
+          "qty": 1,
+          "batchId": "bmx83n86w-vylx"
+        },
+        {
+          "id": "shot-harry-potter",
+          "name": "Гарри Поттер",
+          "price": 349,
+          "size": "60 мл",
+          "note": "",
+          "qty": 2,
+          "batchId": "bmx83n86w-vylx"
+        },
+        {
+          "id": "shot-cloud",
+          "name": "Облако",
+          "price": 349,
+          "size": "60 мл",
+          "note": "",
+          "qty": 2,
+          "batchId": "bmx83n86w-vylx"
+        },
+        {
+          "id": "shot-limonchella",
+          "name": "Лимончелла",
+          "price": 349,
+          "size": "60 мл",
+          "note": "",
+          "qty": 2,
+          "batchId": "bmx83n86w-vylx"
+        },
+        {
+          "id": "kalyan-standard",
+          "name": "Кальян Стандарт",
+          "price": 1500,
+          "size": "",
+          "note": "Musthave-Яблочные Леденцы 50% + Sebero — Маракуйя 50%",
+          "qty": 1,
+          "batchId": "bmx83n86w-vylx"
+        },
+        {
+          "id": "kalyan-standard",
+          "name": "Кальян Стандарт",
+          "price": 1500,
+          "size": "",
+          "note": "Musthave-Напиток Кола 100%",
+          "qty": 1,
+          "batchId": "bmx83n86w-vylx"
+        }
+      ]
     }
   ],
   "closedTables": [
@@ -752,5 +831,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1796325264263
+  "updatedAt": 1796335280669
 }
