@@ -3,7 +3,7 @@
     {
       "table": "1 алик и друг 100% скидка",
       "lastMsgId": 621,
-      "orderNo": 1,
+      "orderNo": 2,
       "items": [
         {
           "id": "shot-hiroshima",
@@ -76,6 +76,15 @@
           "note": "Musthave-Напиток Кола 100%",
           "qty": 1,
           "batchId": "bmx83n86w-vylx"
+        },
+        {
+          "id": "shot-b52",
+          "name": "Б-52",
+          "price": 349,
+          "size": "60 мл",
+          "note": "",
+          "qty": 2,
+          "batchId": "bmx85dun8-1mrj"
         }
       ]
     }
@@ -834,5 +843,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1796336772162
+  "updatedAt": 1796338203212
 }
