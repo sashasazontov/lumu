@@ -3,18 +3,18 @@
     "Musthave-Мандарин Апельсин": 1,
     "Musthave-Арбуз": 5,
     "Musthave-Лесные Ягоды": 0,
-    "Musthave-Малина": 0,
+    "Musthave-Малина": 1,
     "Musthave-Арбуз Виноград и Чернослив": 0,
-    "Musthave-Дыня": 2,
+    "Musthave-Дыня": 1,
     "Musthave-Кислые ягоды": 0,
     "Musthave-Напиток Кола": 0,
     "Musthave-Яблочные Леденцы": 0,
     "Musthave-Вишнёвый Сок": 1,
-    "Musthave-Грейпфрут": 0,
+    "Musthave-Грейпфрут": 2,
     "Musthave-Ягодный морс": 0,
-    "Musthave-Пинкман": 0,
+    "Musthave-Пинкман": 1,
     "Musthave-Ананасовые колечки": 1,
-    "Musthave-Освежающая Мята": 3,
+    "Musthave-Освежающая Мята": 4,
     "Sebero — Энергетик": 3,
     "Sebero — Шипучка яблоко": 1,
     "Dark Side — Сладкий виноград": 3,
@@ -24,7 +24,8 @@
     "Musthave-Садовая клубника": 1,
     "Dark Side — Персик": 0,
     "Sebero — Маракуйя": 2,
-    "Musthave-Банан": 1
+    "Musthave-Банан": 1,
+    "Dark Side — Апельсин,Лимон,Грейпфрут": 1
   },
-  "updatedAt": 1796407600256
+  "updatedAt": 1796407677699
 }
