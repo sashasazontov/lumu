@@ -1,5 +1,22 @@
 {
-  "tables": [],
+  "tables": [
+    {
+      "table": "1 алик",
+      "lastMsgId": 633,
+      "orderNo": 1,
+      "items": [
+        {
+          "id": "kalyan-standard",
+          "name": "Кальян Стандарт",
+          "price": 1350,
+          "size": "",
+          "note": "Musthave-Банан 100%",
+          "qty": 1,
+          "batchId": "bmx9fq5se-zqo2"
+        }
+      ]
+    }
+  ],
   "closedTables": [
     {
       "table": "1 алик и друг 100% скидка",
@@ -864,5 +881,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1796354874151
+  "updatedAt": 1796416039362
 }
