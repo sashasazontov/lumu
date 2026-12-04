@@ -3,7 +3,7 @@
     {
       "table": "1 алик и друг 100% скидка",
       "lastMsgId": 621,
-      "orderNo": 3,
+      "orderNo": 4,
       "items": [
         {
           "id": "shot-hiroshima",
@@ -94,6 +94,15 @@
           "note": "",
           "qty": 2,
           "batchId": "bmx863qz2-56vh"
+        },
+        {
+          "id": "cheese-kosichka",
+          "name": "Сыр",
+          "price": 449,
+          "size": "",
+          "note": "",
+          "qty": 1,
+          "batchId": "bmx88317j-h2bl"
         }
       ]
     }
@@ -852,5 +861,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1796339411055
+  "updatedAt": 1796342737946
 }
