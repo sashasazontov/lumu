@@ -1,5 +1,24 @@
 [
   {
+    "table": "6",
+    "lastMsgId": 641,
+    "orderNo": 1,
+    "items": [
+      {
+        "id": "kalyan-standard",
+        "name": "Кальян Стандарт",
+        "price": 1500,
+        "size": "",
+        "note": "Sebero — Энергетик 100%",
+        "qty": 1,
+        "batchId": "bmxakd7f8-msc9"
+      }
+    ],
+    "guests": 1,
+    "closedAt": "2026-12-05T16:14:59.182Z",
+    "pay": "💳 Перевод"
+  },
+  {
     "checklistAt": "2026-12-05T14:22:41.717Z",
     "type": "open",
     "by": "Егор",
