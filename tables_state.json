@@ -4,6 +4,12 @@
       "table": "1",
       "lastMsgId": 639,
       "orderNo": 1,
+      "items": []
+    },
+    {
+      "table": "6",
+      "lastMsgId": 641,
+      "orderNo": 1,
       "items": [
         {
           "id": "kalyan-standard",
@@ -12,7 +18,7 @@
           "size": "",
           "note": "Sebero — Энергетик 100%",
           "qty": 1,
-          "batchId": "bmxakc8s5-7pf7"
+          "batchId": "bmxakd7f8-msc9"
         }
       ]
     }
@@ -900,5 +906,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1796484256668
+  "updatedAt": 1796484299117
 }
