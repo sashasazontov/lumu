@@ -1,5 +1,10 @@
 [
   {
+    "shiftOpenAt": "2026-12-06T13:43:53.815Z",
+    "openedBy": "Даня",
+    "startCash": 2700
+  },
+  {
     "checklistAt": "2026-12-05T22:23:28.465Z",
     "type": "close",
     "by": "Егор",
