@@ -21,6 +21,22 @@
           "batchId": "bmxc0197m-hu69"
         }
       ]
+    },
+    {
+      "table": "1 Алик",
+      "lastMsgId": 650,
+      "orderNo": 1,
+      "items": [
+        {
+          "id": "coca-cola",
+          "name": "Coca‑Cola",
+          "price": 250,
+          "size": "",
+          "note": "",
+          "qty": 1,
+          "batchId": "bmxc13zsr-96bg"
+        }
+      ]
     }
   ],
   "closedTables": [
@@ -925,5 +941,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1796571083175
+  "updatedAt": 1796572889131
 }
