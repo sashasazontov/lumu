@@ -56,7 +56,9 @@
           "batchId": "bmxdh0vvh-1dhh"
         }
       ]
-    },
+    }
+  ],
+  "closedTables": [
     {
       "table": "7",
       "lastMsgId": 657,
@@ -71,10 +73,11 @@
           "qty": 1,
           "batchId": "bmxdhp5uu-14rl"
         }
-      ]
-    }
-  ],
-  "closedTables": [
+      ],
+      "guests": 1,
+      "closedAt": "2026-12-07T16:41:07.579Z",
+      "pay": "💳 Перевод"
+    },
     {
       "table": "6",
       "lastMsgId": 641,
@@ -976,5 +979,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1796661217374
+  "updatedAt": 1796661669081
 }
