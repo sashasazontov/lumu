@@ -31,6 +31,47 @@
           "batchId": "bmxc13zsr-96bg"
         }
       ]
+    },
+    {
+      "table": "3",
+      "lastMsgId": 656,
+      "orderNo": 1,
+      "items": [
+        {
+          "id": "item-1795483090523",
+          "name": "Lipton Малина",
+          "price": 250,
+          "size": "",
+          "note": "",
+          "qty": 1,
+          "batchId": "bmxdh0vvh-1dhh"
+        },
+        {
+          "id": "kalyan-standard",
+          "name": "Кальян Стандарт",
+          "price": 1500,
+          "size": "",
+          "note": "Musthave-Садовая клубника 100%",
+          "qty": 1,
+          "batchId": "bmxdh0vvh-1dhh"
+        }
+      ]
+    },
+    {
+      "table": "7",
+      "lastMsgId": 657,
+      "orderNo": 1,
+      "items": [
+        {
+          "id": "kalyan-standard",
+          "name": "Кальян Стандарт",
+          "price": 1700,
+          "size": "",
+          "note": "Dark Side — Tropic Ray 100%",
+          "qty": 1,
+          "batchId": "bmxdhp5uu-14rl"
+        }
+      ]
     }
   ],
   "closedTables": [
@@ -935,5 +976,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1796660073531
+  "updatedAt": 1796661217374
 }
