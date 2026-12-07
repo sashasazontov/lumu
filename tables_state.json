@@ -1,12 +1,6 @@
 {
   "tables": [
     {
-      "table": "1",
-      "lastMsgId": 639,
-      "orderNo": 2,
-      "items": []
-    },
-    {
       "table": "6",
       "lastMsgId": 649,
       "orderNo": 1,
@@ -941,5 +935,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1796659964147
+  "updatedAt": 1796660073531
 }
