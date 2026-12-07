@@ -1,5 +1,24 @@
 [
   {
+    "table": "7",
+    "lastMsgId": 657,
+    "orderNo": 1,
+    "items": [
+      {
+        "id": "kalyan-standard",
+        "name": "Кальян Стандарт",
+        "price": 1700,
+        "size": "",
+        "note": "Dark Side — Tropic Ray 100%",
+        "qty": 1,
+        "batchId": "bmxdhp5uu-14rl"
+      }
+    ],
+    "guests": 1,
+    "closedAt": "2026-12-07T16:41:07.579Z",
+    "pay": "💳 Перевод"
+  },
+  {
     "checklistAt": "2026-12-07T13:04:07.064Z",
     "type": "open",
     "by": "Егор",
