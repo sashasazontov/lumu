@@ -1,5 +1,43 @@
 [
   {
+    "table": "1 Алик",
+    "lastMsgId": 650,
+    "orderNo": 3,
+    "items": [
+      {
+        "id": "coca-cola",
+        "name": "Coca‑Cola",
+        "price": 250,
+        "size": "",
+        "note": "",
+        "qty": 1,
+        "batchId": "bmxc13zsr-96bg"
+      },
+      {
+        "id": "kalyan-standard",
+        "name": "Кальян Стандарт",
+        "price": 1500,
+        "size": "",
+        "note": "Musthave-Арбуз 100%",
+        "qty": 1,
+        "batchId": "bmxf1fy6w-qf1n"
+      },
+      {
+        "id": "item-1795311818077",
+        "name": "Вода без газа Bonvida ",
+        "price": 199,
+        "size": "",
+        "note": "",
+        "qty": 1,
+        "batchId": "bmxf1lrgz-4q11"
+      }
+    ],
+    "discount": 100,
+    "guests": 1,
+    "closedAt": "2026-12-08T23:22:06.204Z",
+    "pay": "💵 Наличка"
+  },
+  {
     "checklistAt": "2026-12-08T21:28:37.989Z",
     "type": "close",
     "by": "Егор",
