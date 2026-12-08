@@ -83,7 +83,9 @@
           "batchId": "bmxexdt9w-h3ai"
         }
       ]
-    },
+    }
+  ],
+  "closedTables": [
     {
       "table": "3",
       "lastMsgId": 666,
@@ -98,10 +100,11 @@
           "qty": 1,
           "batchId": "bmxf12r3o-vs4x"
         }
-      ]
-    }
-  ],
-  "closedTables": [
+      ],
+      "guests": 1,
+      "closedAt": "2026-12-08T21:27:51.590Z",
+      "pay": "💳 Перевод"
+    },
     {
       "table": "3",
       "lastMsgId": 656,
@@ -1050,5 +1053,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1796755116825
+  "updatedAt": 1796765273096
 }
