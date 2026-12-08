@@ -4,7 +4,7 @@
     "item-1795311818077": 2,
     "item-1795310786453": 1,
     "pepsi": 19,
-    "beer-280": 137,
+    "beer-280": 135,
     "whiskey": 19,
     "vodka": 20,
     "wine-red": 1,
@@ -20,7 +20,7 @@
     "adrenaline-m": 14,
     "red-bull-b": 15,
     "sambuca": 7,
-    "chips-lays": 14,
+    "chips-lays": 13,
     "red-bull-m": 5,
     "prunes-olives": 3,
     "lipton": 27,
@@ -145,5 +145,5 @@
     "extra-17qjio": 200,
     "extra-1796013117807": 0
   },
-  "updatedAt": 1796661217387
+  "updatedAt": 1796754845342
 }
