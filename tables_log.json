@@ -1,5 +1,24 @@
 [
   {
+    "table": "3",
+    "lastMsgId": 666,
+    "orderNo": 1,
+    "items": [
+      {
+        "id": "kalyan-standard",
+        "name": "Кальян Стандарт",
+        "price": 1500,
+        "size": "",
+        "note": "Musthave-Малина 100%",
+        "qty": 1,
+        "batchId": "bmxf12r3o-vs4x"
+      }
+    ],
+    "guests": 1,
+    "closedAt": "2026-12-08T21:27:51.590Z",
+    "pay": "💳 Перевод"
+  },
+  {
     "shiftOpenAt": "2026-12-08T14:32:26.671Z",
     "openedBy": "Егор",
     "startCash": 2600
