@@ -31,6 +31,40 @@
           "batchId": "bmxc13zsr-96bg"
         }
       ]
+    },
+    {
+      "table": "2",
+      "lastMsgId": 663,
+      "orderNo": 1,
+      "items": [
+        {
+          "id": "kalyan-standard",
+          "name": "Кальян Стандарт",
+          "price": 1700,
+          "size": "",
+          "note": "Dark Side — Redberry 100%",
+          "qty": 1,
+          "batchId": "bmxexdt9w-h3ai"
+        },
+        {
+          "id": "chips-lays",
+          "name": "Чипсы на выбор (LAYS)",
+          "price": 350,
+          "size": "",
+          "note": "Стейк",
+          "qty": 1,
+          "batchId": "bmxexdt9w-h3ai"
+        },
+        {
+          "id": "beer-280",
+          "name": "Пиво за 280",
+          "price": 280,
+          "size": "",
+          "note": "Мельник Budd",
+          "qty": 2,
+          "batchId": "bmxexdt9w-h3ai"
+        }
+      ]
     }
   ],
   "closedTables": [
@@ -982,5 +1016,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1796740336098
+  "updatedAt": 1796748028070
 }
