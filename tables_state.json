@@ -65,6 +65,22 @@
           "batchId": "bmxexdt9w-h3ai"
         }
       ]
+    },
+    {
+      "table": "3",
+      "lastMsgId": 666,
+      "orderNo": 1,
+      "items": [
+        {
+          "id": "kalyan-standard",
+          "name": "Кальян Стандарт",
+          "price": 1500,
+          "size": "",
+          "note": "Musthave-Малина 100%",
+          "qty": 1,
+          "batchId": "bmxf12r3o-vs4x"
+        }
+      ]
     }
   ],
   "closedTables": [
@@ -1016,5 +1032,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1796750809852
+  "updatedAt": 1796754230227
 }
