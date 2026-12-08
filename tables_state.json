@@ -19,7 +19,7 @@
     {
       "table": "1 Алик",
       "lastMsgId": 650,
-      "orderNo": 2,
+      "orderNo": 3,
       "items": [
         {
           "id": "coca-cola",
@@ -38,6 +38,15 @@
           "note": "Musthave-Арбуз 100%",
           "qty": 1,
           "batchId": "bmxf1fy6w-qf1n"
+        },
+        {
+          "id": "item-1795311818077",
+          "name": "Вода без газа Bonvida ",
+          "price": 199,
+          "size": "",
+          "note": "",
+          "qty": 1,
+          "batchId": "bmxf1lrgz-4q11"
         }
       ]
     },
@@ -1041,5 +1050,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1796754845336
+  "updatedAt": 1796755116825
 }
