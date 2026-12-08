@@ -61,7 +61,7 @@
           "price": 280,
           "size": "",
           "note": "Мельник Budd",
-          "qty": 2,
+          "qty": 4,
           "batchId": "bmxexdt9w-h3ai"
         }
       ]
@@ -1016,5 +1016,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1796748028070
+  "updatedAt": 1796750809852
 }
