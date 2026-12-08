@@ -19,7 +19,7 @@
     {
       "table": "1 Алик",
       "lastMsgId": 650,
-      "orderNo": 1,
+      "orderNo": 2,
       "items": [
         {
           "id": "coca-cola",
@@ -29,6 +29,15 @@
           "note": "",
           "qty": 1,
           "batchId": "bmxc13zsr-96bg"
+        },
+        {
+          "id": "kalyan-standard",
+          "name": "Кальян Стандарт",
+          "price": 1500,
+          "size": "",
+          "note": "Musthave-Арбуз 100%",
+          "qty": 1,
+          "batchId": "bmxf1fy6w-qf1n"
         }
       ]
     },
@@ -1032,5 +1041,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1796754230227
+  "updatedAt": 1796754845336
 }
