@@ -1294,6 +1294,9 @@
           "name": "Musthave-Освежающая Мята"
         },
         {
+          "name": "Musthave-Персик"
+        },
+        {
           "name": "Sebero — Энергетик"
         },
         {
@@ -1301,6 +1304,9 @@
         },
         {
           "name": "Sebero — Маракуйя"
+        },
+        {
+          "name": "Sebero — Кислый лимон"
         },
         {
           "name": "Dark Side — Грейпфрут",
@@ -1412,6 +1418,9 @@
           "name": "Musthave-Освежающая Мята"
         },
         {
+          "name": "Musthave-Персик"
+        },
+        {
           "name": "Sebero — Энергетик"
         },
         {
@@ -1419,6 +1428,9 @@
         },
         {
           "name": "Sebero — Маракуйя"
+        },
+        {
+          "name": "Sebero — Кислый лимон"
         },
         {
           "name": "Dark Side — Грейпфрут",
@@ -1530,6 +1542,9 @@
           "name": "Musthave-Освежающая Мята"
         },
         {
+          "name": "Musthave-Персик"
+        },
+        {
           "name": "Sebero — Энергетик"
         },
         {
@@ -1537,6 +1552,9 @@
         },
         {
           "name": "Sebero — Маракуйя"
+        },
+        {
+          "name": "Sebero — Кислый лимон"
         },
         {
           "name": "Dark Side — Грейпфрут",
@@ -1648,6 +1666,9 @@
           "name": "Musthave-Освежающая Мята"
         },
         {
+          "name": "Musthave-Персик"
+        },
+        {
           "name": "Sebero — Энергетик"
         },
         {
@@ -1655,6 +1676,9 @@
         },
         {
           "name": "Sebero — Маракуйя"
+        },
+        {
+          "name": "Sebero — Кислый лимон"
         },
         {
           "name": "Dark Side — Грейпфрут",
@@ -1758,6 +1782,9 @@
         },
         {
           "name": "Musthave-Банан"
+        },
+        {
+          "name": "Musthave-Персик"
         }
       ]
     },
@@ -1807,9 +1834,18 @@
       "title": "Sebero",
       "img": "https://cc3c1d0e-8670-4dd9-a682-ec9798e4a2e8.selstorage.ru/gkgenjz/012fca6a-94f5-4aa4-9e6f-eee9092991cf/012fca6a-94f5-4aa4-9e6f-eee9092991cf-2108672.jpeg",
       "list": [
-        "Sebero — Энергетик",
-        "Sebero — Шипучка яблоко",
-        "Sebero — Маракуйя"
+        {
+          "name": "Sebero — Энергетик"
+        },
+        {
+          "name": "Sebero — Шипучка яблоко"
+        },
+        {
+          "name": "Sebero — Маракуйя"
+        },
+        {
+          "name": "Sebero — Кислый лимон"
+        }
       ]
     },
     {
