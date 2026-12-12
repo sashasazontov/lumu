@@ -1,22 +1,6 @@
 {
   "tables": [
     {
-      "table": "6",
-      "lastMsgId": 649,
-      "orderNo": 1,
-      "items": [
-        {
-          "id": "kalyan-standard",
-          "name": "Кальян Стандарт",
-          "price": 1500,
-          "size": "",
-          "note": "Sebero — Энергетик 100%",
-          "qty": 1,
-          "batchId": "bmxc0197m-hu69"
-        }
-      ]
-    },
-    {
       "table": "2",
       "lastMsgId": 663,
       "orderNo": 1,
@@ -52,6 +36,25 @@
     }
   ],
   "closedTables": [
+    {
+      "table": "6",
+      "lastMsgId": 649,
+      "orderNo": 1,
+      "items": [
+        {
+          "id": "kalyan-standard",
+          "name": "Кальян Стандарт",
+          "price": 1500,
+          "size": "",
+          "note": "Sebero — Энергетик 100%",
+          "qty": 1,
+          "batchId": "bmxc0197m-hu69"
+        }
+      ],
+      "discount": 100,
+      "closedAt": "2026-12-12T14:20:41.057Z",
+      "pay": "💳 Перевод"
+    },
     {
       "table": "1 Алик",
       "lastMsgId": 650,
@@ -1057,5 +1060,5 @@
       "pay": "💳 Перевод"
     }
   ],
-  "updatedAt": 1796772127710
+  "updatedAt": 1797085242574
 }
